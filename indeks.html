@@ -192,13 +192,14 @@
             border-bottom: 1px solid rgba(0,0,0,0.03);
         }
         
-        .schedule-header-label {
+        .header-label {
             font-size: 0.85rem;
             font-weight: 700;
             color: var(--text-dark);
             margin-bottom: 20px;
             display: inline-block;
-            border-bottom: 2px solid var(--primary);
+letter-spacing:5px;
+            text-transform-uppercase;
             padding-bottom: 4px;
         }
 
@@ -253,6 +254,7 @@
             flex-wrap: wrap;
             gap: 8px;
             margin-bottom: 24px;
+            justify-content: space-between;
         }
 
         .time-pill {
@@ -267,6 +269,9 @@
 
         .time-pill .day {
             padding: 8px 12px;
+            border-radius: 50px;
+            background-color: var(--primary);
+            color:white;
         }
         
         .time-pill .time {
@@ -442,7 +447,8 @@
 
         <!-- LAYANAN (VERTICAL LIST) -->
         <div class="section-header animate delay-2">
-            <h2>Layanan Spesialis</h2>
+                    <div class="sheader-label">Layanan Praktik</div>
+            <h2>Pilih layanan spesialistik</h2>
             <a href="https://wa.me/6287897772642" target="_blank" style="display:none;">Tanyakan masalah lain</a>
         </div>
         <div class="service-list animate delay-2">
@@ -450,7 +456,7 @@
                 <div class="service-icon"><i class="fa-solid fa-lungs"></i></div>
                 <div class="service-info">
                     <h3>Manifestasi Oral Penyakit Sistemik</h3>
-                    <p>Penanganan kelainan mulut akibat autoimun, diabetes, dan kondisi medis lainnya. (Layanan Utama)</p>
+                    <p>Penanganan kelainan mulut akibat autoimun, diabetes, dan kondisi medis lainnya, seperti mulut kering, bau mulut atau benjolan gak jelas</p>
                 </div>
                 <i class="fa-solid fa-chevron-right service-arrow"></i>
             </a>
@@ -458,7 +464,7 @@
                 <div class="service-icon"><i class="fa-solid fa-ribbon"></i></div>
                 <div class="service-info">
                     <h3>Deteksi Lesi Pre-Kanker & Kanker Mulut</h3>
-                    <p>Skrining kelainan berpotensi kanker di rongga mulut.</p>
+                    <p>Skrining kelainan berpotensi keganasan di rongga mulut, atau pemeriksaan sariawan yang dicurigai sebagai kanker mulut.</p>
                 </div>
                 <i class="fa-solid fa-chevron-right service-arrow"></i>
             </a>
@@ -466,7 +472,7 @@
                 <div class="service-icon"><i class="fa-solid fa-virus"></i></div>
                 <div class="service-info">
                     <h3>Sariawan Kronis dan Tak Membaik</h3>
-                    <p>Sariawan berulang, luka pada lidah, gusi, dan pipi.</p>
+                    <p>Sariawan berulang, luka pada lidah, gusi, dan pipi, yang gak hilang bermingu-minggu atau berbulan-bulan!</p>
                     
                 </div>
                 <i class="fa-solid fa-chevron-right service-arrow"></i>
@@ -475,63 +481,13 @@
                 <div class="service-icon"><i class="fa-solid fa-syringe"></i></div>
                 <div class="service-info">
                     <h3>Manifestasi Paska Kemo & Radioterapi</h3>
-                    <p>Persiapan kesehatan mulut sebelum terapi kanker.</p>
+                    <p>Persiapan kesehatan mulut sebelum, saat dan setelah terapi kanker, supaya tidak muncul kondisi penambah derita di rongga mulut.</p>
                 </div>
                 <i class="fa-solid fa-chevron-right service-arrow"></i>
             </a>
         </div>
 
-        <!-- EBOOK (HORIZONTAL SCROLL) -->
-        <div class="section-header animate delay-3">
-            <h2>Ebook Edukasi</h2>
-            <a href="https://desty.store/dentabook/products" target="_blank">Semua Ebook</a>
-        </div>
-        <div class="h-scroll animate delay-3">
-            <!-- Ebook 1 -->
-            <div class="ebook-item">
-                <div class="ebook-cover"><i class="fa-solid fa-book-medical"></i></div>
-                <div class="ebook-content">
-                    <h3>Mitos Fakta Kesehatan Gigi</h3>
-                    <p>Meluruskan mitos populer seputar kesehatan gigi & mulut.</p>
-                    <button class="btn-beli" onclick="openModal('Mitos Fakta Kesehatan Gigi', 'Meluruskan mitos populer seputar kesehatan gigi & mulut yang sering menyesatkan.')">
-                        <i class="fa-solid fa-cart-shopping"></i> Beli
-                    </button>
-                </div>
-            </div>
-            <!-- Ebook 2 -->
-            <div class="ebook-item">
-                <div class="ebook-cover"><i class="fa-solid fa-tooth"></i></div>
-                <div class="ebook-content">
-                    <h3>4 Tepat 5 Sempurna</h3>
-                    <p>Panduan langkah demi langkah menyikat gigi yang benar.</p>
-                    <button class="btn-beli" onclick="openModal('4 Tepat 5 Sempurna', 'Panduan visual langkah demi langkah menyikat gigi yang benar dan efektif.')">
-                        <i class="fa-solid fa-cart-shopping"></i> Beli
-                    </button>
-                </div>
-            </div>
-            <!-- Ebook 3 -->
-            <div class="ebook-item">
-                <div class="ebook-cover"><i class="fa-solid fa-baby"></i></div>
-                <div class="ebook-content">
-                    <h3>Kesehatan Gigi Ibu Hamil</h3>
-                    <p>Informasi penting perawatan gigi dan mulut saat kehamilan.</p>
-                    <button class="btn-beli" onclick="openModal('Kesehatan Gigi Mulut Pada Masa Kehamilan', 'Informasi penting dan aman seputar perawatan gigi dan mulut saat masa kehamilan.')">
-                        <i class="fa-solid fa-cart-shopping"></i> Beli
-                    </button>
-                </div>
-            </div>
-            <!-- Ebook 4 -->
-            <div class="ebook-item">
-                <div class="ebook-cover"><i class="fa-solid fa-circle-question"></i></div>
-                <div class="ebook-content">
-                    <h3>28 Pertanyaan Yang Gak Bisa Dijawab Dokter Gigi</h3>
-                    <p>Jawaban jujur atas pertanyaan pasien yang sering terlewat.</p>
-                    <button class="btn-beli" onclick="openModal('28 Pertanyaan Yang Gak Bisa Dijawab Dokter Gigi', 'Jawaban jujur dan lugas atas pertanyaan pasien yang sering terlewat atau sulit dijawab.')">
-                        <i class="fa-solid fa-cart-shopping"></i> Beli
-                    </button>
-                </div>
-            </div>
-        </div>
+        
 
     </main>
 
@@ -539,7 +495,7 @@
     <!-- --- SECTION JADWAL (FULL BLEED WARNA KREM) --- -->
     <!-- ========================================= -->
     <section class="schedule-section animate delay-4">
-        <div class="schedule-header-label">Lokasi Praktik</div>
+        <div class="sheader-label">Lokasi Praktik</div>
         <div class="schedule-title">
             <h2>Mau periksa<br>di <span>mana?</span></h2>
             <p class="schedule-desc">Pilih lokasi untuk melihat jadwal dan membuat janji.</p>
@@ -548,7 +504,7 @@
         <!-- Kartu RS Juanda Kuningan -->
         <div class="location-card">
             <!-- Gambar: Menggunakan Unsplash RS sebagai placeholder. Ganti dengan URL foto bangunan asli jika ada. -->
-            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="RS Juanda Kuningan" class="location-image">
+            <img src="https://rumahsakitjuanda.com/images/juanda/frontjuanda.jpg" alt="RS Juanda Kuningan" class="location-image">
             <div class="location-body">
                 <h3>RS Juanda Kuningan</h3>
                 <div class="location-address">Jl. Ir. H. Juanda No.207, Purwawinangun, Kec. Kuningan, Kab. Kuningan, Jawa Barat 45511</div>
@@ -645,7 +601,60 @@
 
         <div style="height: 20px;"></div>
     </main>
-
+    
+        <main class="app-content">
+<!-- EBOOK (HORIZONTAL SCROLL) -->
+        <div class="section-header animate delay-3">
+            <h2>Ebook Edukasi</h2>
+            <a href="https://desty.store/dentabook/products" target="_blank">Semua Ebook</a>
+        </div>
+        <div class="h-scroll animate delay-3">
+            <!-- Ebook 1 -->
+            <div class="ebook-item">
+                <div class="ebook-cover"><i class="fa-solid fa-book-medical"></i></div>
+                <div class="ebook-content">
+                    <h3>Mitos Fakta Kesehatan Gigi</h3>
+                    <p>Meluruskan mitos populer seputar kesehatan gigi & mulut.</p>
+                    <button class="btn-beli" onclick="openModal('Mitos Fakta Kesehatan Gigi', 'Meluruskan mitos populer seputar kesehatan gigi & mulut yang sering menyesatkan.')">
+                        <i class="fa-solid fa-cart-shopping"></i> Beli
+                    </button>
+                </div>
+            </div>
+            <!-- Ebook 2 -->
+            <div class="ebook-item">
+                <div class="ebook-cover"><i class="fa-solid fa-tooth"></i></div>
+                <div class="ebook-content">
+                    <h3>4 Tepat 5 Sempurna</h3>
+                    <p>Panduan langkah demi langkah menyikat gigi yang benar.</p>
+                    <button class="btn-beli" onclick="openModal('4 Tepat 5 Sempurna', 'Panduan visual langkah demi langkah menyikat gigi yang benar dan efektif.')">
+                        <i class="fa-solid fa-cart-shopping"></i> Beli
+                    </button>
+                </div>
+            </div>
+            <!-- Ebook 3 -->
+            <div class="ebook-item">
+                <div class="ebook-cover"><i class="fa-solid fa-baby"></i></div>
+                <div class="ebook-content">
+                    <h3>Kesehatan Gigi Ibu Hamil</h3>
+                    <p>Informasi penting perawatan gigi dan mulut saat kehamilan.</p>
+                    <button class="btn-beli" onclick="openModal('Kesehatan Gigi Mulut Pada Masa Kehamilan', 'Informasi penting dan aman seputar perawatan gigi dan mulut saat masa kehamilan.')">
+                        <i class="fa-solid fa-cart-shopping"></i> Beli
+                    </button>
+                </div>
+            </div>
+            <!-- Ebook 4 -->
+            <div class="ebook-item">
+                <div class="ebook-cover"><i class="fa-solid fa-circle-question"></i></div>
+                <div class="ebook-content">
+                    <h3>28 Pertanyaan Yang Gak Bisa Dijawab Dokter Gigi</h3>
+                    <p>Jawaban jujur atas pertanyaan pasien yang sering terlewat.</p>
+                    <button class="btn-beli" onclick="openModal('28 Pertanyaan Yang Gak Bisa Dijawab Dokter Gigi', 'Jawaban jujur dan lugas atas pertanyaan pasien yang sering terlewat atau sulit dijawab.')">
+                        <i class="fa-solid fa-cart-shopping"></i> Beli
+                    </button>
+                </div>
+            </div>
+        </div>
+        </main>
     <!-- BOTTOM NAVIGATION -->
     <nav class="bottom-nav">
         <a href="#" class="nav-item active">
