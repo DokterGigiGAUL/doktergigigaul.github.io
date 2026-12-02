@@ -8,7 +8,7 @@
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
     <style>
@@ -39,7 +39,7 @@
 
         * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
         body {
-            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-family: 'Inter', sans-serif;
             background-color: var(--bg-body);
             color: var(--text-dark);
             display: flex;
@@ -75,17 +75,17 @@
         }
         .user-greeting { display: flex; flex-direction: column; }
         .user-greeting span { font-size: 0.8rem; color: var(--text-muted); }
-        .user-greeting strong { font-size: 1.1rem; color: var(--primary); }
+        .user-greeting strong { font-size: 1.1rem; color: var(--primary); font-weight:800; }
         .header-icon {
             width: 42px; height: 42px;
-            background: var(--primary-soft);
+            /*background: var(--primary-soft);*/
             border-radius: 50%;
             display: flex; align-items: center; justify-content: center;
             color: var(--primary); font-size: 1.2rem;
         }
 
         /* --- MAIN CONTENT --- */
-        .app-content { padding: 20px; }
+        .app-content { padding: 24px; }
 
         /* --- HERO CARD --- */
         .hero-card {
@@ -424,26 +424,57 @@ letter-spacing:5px;
     <!-- HEADER -->
     <header class="app-header">
         <div class="user-greeting">
-            <span>Selamat datang,</span>
+            <strong>dokter.mulut</strong>
         </div>
         <div class="header-icon">
-            <i class="fa-solid fa-tooth"></i>
+            <i class="fa-solid fa-face-smile"></i>
         </div>
     </header>
 
     <main class="app-content">
 
-        <!-- HERO PROFILE -->
-        <section class="hero-card animate delay-1">
-            <div class="sheader-label">Spesialis penyakit mulut. </div>
-            <img src="https://via.placeholder.com/150/8FAA99/FFFFFF?text=Foto" alt="drg. Agam" class="hero-avatar" style="display:none;">
-            <div class="hero-info">
-                <h1>Masalah di mulutmu belum ada kejelasannya?</h1>
-                <p>Dapatkan penjelasan sejelas-jelasnya mengenai tindakan apa yang diperlukan untuk mengatasi masalah kesehatan mulut yang kamu alami dengan dokter gigi spesialis penyakit mulut drg. Agam Ferry, Sp/PM.</p>
-                <span class="badge"><i class="fa-solid fa-star"></i> 9+ Tahun Pengalaman</span>
+        <!-- ========================================= -->
+        <!-- --- HERO SECTION BARU (SPLIT STYLE) --- -->
+        <!-- ========================================= -->
+        <section class="hero-wrapper animate delay-1">
+            
+            <!-- Bagian Teks -->
+            <div class="hero-text-area">
+                <div class="hero-pre-header">Spesialis Penyakit Mulut</div>
+                <h1 class="hero-title">Masalah di mulutmu belum ada kejelasannya?</h1>
+                <p class="hero-desc">Dapatkan penjelasan sejelas-jelasnya mengenai tindakan apa yang diperlukan untuk mengatasi masalah kesehatan mulut yang kamu alami dengan dokter gigi spesialis penyakit mulut drg. Agam Ferry, Sp.PM.</p>
+                
+                <!-- Tombol Sejajar Horizontal -->
+                <div class="hero-buttons">
+                    <a href="https://wa.me/6287897772642" target="_blank" class="btn-hero btn-hero-primary">
+                        Konsultasi <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#layanan" class="btn-hero btn-hero-outline">
+                        Lihat Layanan
+                    </a>
+                </div>
+
+                <div class="hero-trust-badge">
+                    <div class="dot-green"></div>
+                    <span>9+ Tahun Pengalaman Spesialis</span>
+                </div>
+            </div>
+
+            <!-- Bagian Foto -->
+            <div class="hero-image-area">
+                <!-- GANTI SRC DENGAN FOTO ANDA -->
+                <img src="https://via.placeholder.com/400x500/DDEAE2/3A5241?text=Foto+drg.+Agam" alt="drg. Agam Ferry Erwana" class="hero-image">
+                
+                <!-- Kartu Nama Melayang -->
+                <div class="floating-card">
+                    <div class="floating-card-pre">Dibuat Oleh</div>
+                    <div class="floating-card-name">
+                        drg. Agam F. Erwana <i class="fa-solid fa-circle-check verified-icon"></i>
+                    </div>
+                    <div class="floating-card-desc">Spesialis Penyakit Mulut</div>
+                </div>
             </div>
         </section>
-
         <!-- PESAN KUNCI -->
         <div style="margin-top: 20px; padding: 12px; background: #FFF8E7; border-radius: 12px; border-left: 3px solid var(--accent); font-size: 0.8rem; font-weight: 500; color: #7A5F1E;" class="animate delay-1">
             <i class="fa-solid fa-quote-left"></i> Masalah kesehatan di dalam mulut, bukan cuma masalah gigi.
