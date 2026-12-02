@@ -84,8 +84,193 @@
             color: var(--primary); font-size: 1.2rem;
         }
 
-        /* --- MAIN CONTENT --- */
-        .app-content { padding: 24px; }
+       /* --- MAIN CONTENT --- */
+        .app-content { padding: 20px; }
+
+        /* ========================================= */
+        /* --- HERO SECTION BARU (SPLIT STYLE) --- */
+        /* ========================================= */
+        .hero-wrapper {
+            background: var(--primary-dark);
+            color: var(--white);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            position: relative;
+            margin-bottom: 20px;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 10px 20px rgba(74, 109, 88, 0.2);
+        }
+
+        .hero-text-area {
+            padding: 30px 24px;
+            position: relative;
+            z-index: 2;
+            flex: 1.2;
+            background-image: url("data:image/svg+xml,%3Csvg width='400' height='100' viewBox='0 0 400 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 50 L150 50 L160 30 L170 70 L180 50 L400 50' stroke='rgba(255,255,255,0.05)' stroke-width='2' fill='none'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: bottom center;
+            background-size: 100%;
+        }
+        
+        .hero-pre-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.65rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--primary-light);
+            margin-bottom: 16px;
+        }
+        .hero-pre-header::before {
+            content: '';
+            display: block;
+            width: 20px;
+            height: 2px;
+            background: var(--accent);
+        }
+
+        .hero-title {
+            font-size: 1.8rem;
+            line-height: 1.2;
+            margin-bottom: 16px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        .hero-desc {
+            font-size: 0.85rem;
+            color: rgba(255,255,255,0.8);
+            margin-bottom: 24px;
+            line-height: 1.6;
+        }
+
+        /* Tombol Sejajar Horizontal */
+        .hero-buttons {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+        
+        .btn-hero {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px 10px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+        
+        .btn-hero-primary {
+            background: #A85D5D;
+            color: var(--white);
+            box-shadow: 0 4px 15px rgba(168, 93, 93, 0.3);
+        }
+        .btn-hero-primary:active { background: #8F4D4D; transform: scale(0.98); }
+
+        .btn-hero-outline {
+            background: transparent;
+            color: var(--white);
+            border: 1px solid rgba(255,255,255,0.3);
+        }
+        .btn-hero-outline:active { background: rgba(255,255,255,0.1); transform: scale(0.98); }
+
+        .hero-trust-badge {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.75rem;
+            color: rgba(255,255,255,0.7);
+        }
+        .dot-green {
+            width: 8px; height: 8px;
+            background: #4ade80;
+            border-radius: 50%;
+        }
+
+        .hero-image-area {
+            background: var(--bg-warm);
+            position: relative;
+            min-height: 220px;
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            padding-top: 30px;
+        }
+
+        .hero-image {
+            width: 100%;
+            max-width: 250px;
+            object-fit: cover;
+            object-position: top;
+            display: block;
+            min-height: 200px;
+        }
+
+        .floating-card {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            right: 20px;
+            background: var(--white);
+            padding: 16px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            z-index: 3;
+        }
+
+        .floating-card-pre {
+            font-size: 0.6rem;
+            font-weight: 700;
+            color: #A85D5D;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 4px;
+        }
+
+        .floating-card-name {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 1.1rem;
+            font-weight: 800;
+            color: var(--text-dark);
+            margin-bottom: 4px;
+        }
+        
+        .verified-icon {
+            color: #A85D5D;
+            font-size: 1rem;
+        }
+
+        .floating-card-desc {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+        }
+
+        /* --- SECTION TITLE --- */
+        .section-header {
+            display: flex; justify-content: space-between; align-items: center;
+            margin: 28px 0 16px;
+            text-transform:uppercase;
+            letter-spacing:3px;
+            font-size:0.8em;
+        }
+        .section-header h2 { font-size: 1.1rem; font-weight: 700; }
+        .section-header a { font-size: 0.8rem; color: var(--primary); font-weight: 600; text-decoration: none; }
+        
+        /* Label Khusus (Tambahan Anda) */
+        .section-header-label {
+            margin-top: 28px;
+            margin-bottom: 16px;
+        }
 
         /* --- HERO CARD --- */
         .hero-card {
