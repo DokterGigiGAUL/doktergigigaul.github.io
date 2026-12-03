@@ -24,6 +24,7 @@
             --text-muted: #6B7C71;
             --white: #FFFFFF;
             --black:#111111;
+            --maroon:#A85D5D;
             
             /* Warna baru untuk section jadwal */
             --bg-warm: #FCFAF5; 
@@ -92,7 +93,7 @@
         /* --- HERO SECTION BARU (SPLIT STYLE) --- */
         /* ========================================= */
         .hero-wrapper {
-            background: var(--black);
+            background: var(--primary);
             color: var(--white);
             border-radius: var(--radius-lg);
             overflow: hidden;
@@ -170,8 +171,8 @@
         }
         
         .btn-hero-primary {
-            background: var(--primary);
-            color: var(--white);
+            background: var(--primary-light);
+    color: var(--white);
             /*box-shadow: 0 4px 15px rgba(168, 93, 93, 0.3);*/
         }
         .btn-hero-primary:active { background: #8F4D4D; transform: scale(0.98); }
@@ -241,7 +242,7 @@
         .floating-card-pre {
             font-size: 0.6rem;
             font-weight: 700;
-            color: #A85D5D;
+            color: var(--maroon);
             letter-spacing: 1px;
             text-transform: uppercase;
             margin-bottom: 4px;
@@ -258,7 +259,7 @@
         }
         
         .verified-icon {
-            color: #A85D5D;
+            color: var(--primary);
             font-size: 1rem;
         }
 
@@ -637,8 +638,8 @@ letter-spacing:5px;
             border: 1px solid var(--bg-body);
             }
 .hero-image {
-    width: 120%;
-    /* max-width: 250px; */
+  /*  width: 120%;
+     max-width: 250px; */
     object-fit: cover;
     object-position: top;
     display: block;
@@ -710,7 +711,7 @@ letter-spacing:5px;
         </section>
         
         <!-- PESAN KUNCI -->
-        <div style="margin-top: 20px; padding: 12px; background: #FFF8E7; border-radius: 12px; border-left: 3px solid var(--accent); font-size: 0.8rem; font-weight: 500; color: #7A5F1E;" class="animate delay-1">
+        <div style="margin-top: 20px; padding: 12px; background: #FFF8E7; border-radius: 0px; border-left: 3px solid var(--accent); font-size: 0.8rem; font-weight: 500; color: #7A5F1E;" class="animate delay-1">
             <i class="fa-solid fa-quote-left"></i> Masalah kesehatan di dalam mulut, bukan cuma masalah gigi.
         </div>
 
@@ -719,7 +720,6 @@ letter-spacing:5px;
                     <div class="floating-card-pre">Layanan Praktik</div>
             <h2>Pilih layanan spesialistik</h2>
             <a href="https://wa.me/6287897772642" target="_blank" style="display:none;">Tanyakan masalah lain</a>
-        </div>
         <div class="service-list animate delay-2">
             <a href="https://wa.me/6287897772642" class="service-card featured">
                 <div class="service-icon"><i class="fa-solid fa-lungs"></i></div>
@@ -729,6 +729,7 @@ letter-spacing:5px;
                 </div>
                 <i class="fa-solid fa-chevron-right service-arrow"></i>
             </a>
+                    </div>
             <a href="https://wa.me/6287897772642" class="service-card">
                 <div class="service-icon"><i class="fa-solid fa-ribbon"></i></div>
                 <div class="service-info">
