@@ -23,6 +23,7 @@
             --text-dark: #1A241D;
             --text-muted: #6B7C71;
             --white: #FFFFFF;
+            --black:#111111;
             
             /* Warna baru untuk section jadwal */
             --bg-warm: #FCFAF5; 
@@ -91,7 +92,7 @@
         /* --- HERO SECTION BARU (SPLIT STYLE) --- */
         /* ========================================= */
         .hero-wrapper {
-            background: var(--primary);
+            background: var(--black);
             color: var(--white);
             border-radius: var(--radius-lg);
             overflow: hidden;
@@ -103,7 +104,7 @@
         }
 
         .hero-text-area {
-            padding: 30px 24px;
+            padding: 24px;
             position: relative;
             z-index: 2;
             flex: 1.2;
@@ -169,9 +170,9 @@
         }
         
         .btn-hero-primary {
-            background: #A85D5D;
+            background: var(--primary);
             color: var(--white);
-            box-shadow: 0 4px 15px rgba(168, 93, 93, 0.3);
+            /*box-shadow: 0 4px 15px rgba(168, 93, 93, 0.3);*/
         }
         .btn-hero-primary:active { background: #8F4D4D; transform: scale(0.98); }
 
@@ -201,8 +202,9 @@
             min-height: 220px;
             display: flex;
             align-items: flex-end;
-            justify-content: center;
-            padding-top: 30px;
+            justify-content: right;
+            padding-top: 24px;
+            border: 1px solid var(--bg-body);
         }
 
         .hero-image {
@@ -651,7 +653,10 @@ letter-spacing:5px;
                 <!-- GANTI SRC DENGAN FOTO ANDA -->
                 <img src="assets/IMG_2279.png" alt="drg. Agam Ferry Erwana" class="hero-image">
                 
-                <!-- Kartu Nama Melayang -->
+                
+            </div>
+        </section>
+        <!-- Kartu Nama Melayang -->
                 <div class="floating-card">
                     <div class="floating-card-pre">Dokter mulut</div>
                     <div class="floating-card-name">
@@ -659,9 +664,6 @@ letter-spacing:5px;
                     </div>
                     <div class="floating-card-desc">Spesialis Penyakit Mulut</div>
                 </div>
-            </div>
-        </section>
-        
         <!-- PESAN KUNCI -->
         <div style="margin-top: 20px; padding: 12px; background: #FFF8E7; border-radius: 12px; border-left: 3px solid var(--accent); font-size: 0.8rem; font-weight: 500; color: #7A5F1E;" class="animate delay-1">
             <i class="fa-solid fa-quote-left"></i> Masalah kesehatan di dalam mulut, bukan cuma masalah gigi.
