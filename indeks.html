@@ -192,7 +192,7 @@
         }
         .dot-green {
             width: 8px; height: 8px;
-            background: #4ade80;
+            background: darkseagreen;
             border-radius: 50%;
         }
 
@@ -201,12 +201,22 @@
             position: relative;
             min-height: 220px;
             display: flex;
-            align-items: flex-end;
+            align-items: center;
             justify-content: right;
             padding-top: 24px;
             border: 1px solid var(--bg-body);
         }
-
+        .hero-image {
+        max-width: 85%;
+    /* max-width: 250px; */
+    object-fit: cover;
+    object-position: top;
+    display: block;
+    max-height: 50%;
+            position: fixed;
+    right: -40px;
+        }
+        /*
         .hero-image {
             width: 100%;
             max-width: 250px;
@@ -214,7 +224,7 @@
             object-position: top;
             display: block;
             min-height: 200px;
-        }
+        }*/
 
         .floating-card {
             position: absolute;
@@ -603,7 +613,7 @@ letter-spacing:5px;
         .delay-3 { animation-delay: 0.3s; }
         .delay-4 { animation-delay: 0.4s; }
         
-@media screen and (min-width: 481px) {
+@media screen and (min-width: 1024px) {
 .app-container {
             width: 100%;
             max-width: 1024px;
@@ -626,8 +636,16 @@ letter-spacing:5px;
             padding-top: 24px;
             border: 1px solid var(--bg-body);
             }
+.hero-image {
+    width: 120%;
+    /* max-width: 250px; */
+    object-fit: cover;
+    object-position: top;
+    display: block;
+    max-height: 100%;
+    }
     .hero-title {
-            font-size: 3.6rem;
+            font-size: 2.4rem;
             line-height: 1.2;
         }
 }
