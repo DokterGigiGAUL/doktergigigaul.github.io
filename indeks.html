@@ -89,7 +89,7 @@
         }
 
        /* --- MAIN CONTENT --- */
-        .app-content { padding: 20px; }
+        .app-content { padding: 12px 24px 0; }
 
         /* ========================================= */
         /* --- HERO SECTION BARU (SPLIT STYLE) --- */
@@ -390,7 +390,7 @@
         .schedule-section {
             background-color: var(--bg-body);
             padding: 40px 24px;
-            margin: 30px 0px 0; /* Full bleed ke samping */
+            margin: 0px 0px 0; /* Full bleed ke samping */
             border-top: 1px solid rgba(0,0,0,0.03);
             border-bottom: 1px solid rgba(0,0,0,0.03);
         }
@@ -458,12 +458,11 @@ letter-spacing:5px;
             gap: 8px;
             margin-bottom: 24px;
             justify-content: space-between;
-            background: #E8E8E8;
         }
 
         .time-pill {
             display: flex;
-            background: var(--pill-bg);
+            background: #E8E8E8;
             border-radius: 50px;
             overflow: hidden;
             font-size: 0.9rem;
@@ -656,8 +655,21 @@ letter-spacing:5px;
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 16px;
+    }
+
+    .location-card {
+    background: var(--white);
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: var(--shadow-soft);
     margin-bottom: 24px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
 }
+    .location-image {
+    height: 100%;}
+    
 }
     </style>
 </head>
@@ -740,7 +752,7 @@ letter-spacing:5px;
                     <h3>Manifestasi Oral Penyakit Sistemik</h3>
                     <p>Penanganan kelainan mulut akibat penyakit sistemik (cth.diabetes), seperti mulut kering, bau mulut atau benjolan gak jelas</p>
                 </div>
-                <i class="fa-solid fa-chevron-right service-arrow"></i>
+                <i class="fa-solid fa-chevron-right service-arrow" style="display:none"></i>
             </a>
                     
             <a href="https://wa.me/6287897772642" class="service-card">
@@ -749,7 +761,7 @@ letter-spacing:5px;
                     <h3>Deteksi Lesi Pre-Kanker & Kanker Mulut</h3>
                     <p>Skrining kelainan berpotensi keganasan di rongga mulut, atau pemeriksaan sariawan yang dicurigai sebagai kanker mulut.</p>
                 </div>
-                <i class="fa-solid fa-chevron-right service-arrow"></i>
+                <i class="fa-solid fa-chevron-right service-arrow" style="display:none"></i>
             </a>
             <a href="https://wa.me/6287897772642" class="service-card">
                 <div class="service-icon"><i class="fa-solid fa-virus"></i></div>
@@ -758,7 +770,7 @@ letter-spacing:5px;
                     <p>Sariawan berulang, luka pada lidah, gusi, dan pipi, yang gak hilang bermingu-minggu atau berbulan-bulan!</p>
                     
                 </div>
-                <i class="fa-solid fa-chevron-right service-arrow"></i>
+                <i class="fa-solid fa-chevron-right service-arrow" style="display:none"></i>
             </a>
             <a href="https://wa.me/6287897772642" class="service-card">
                 <div class="service-icon"><i class="fa-solid fa-syringe"></i></div>
@@ -766,7 +778,7 @@ letter-spacing:5px;
                     <h3>Manifestasi Paska Kemo & Radioterapi</h3>
                     <p>Persiapan kesehatan mulut sebelum, saat dan setelah terapi kanker, supaya tidak muncul kondisi penambah derita di rongga mulut.</p>
                 </div>
-                <i class="fa-solid fa-chevron-right service-arrow"></i>
+                <i class="fa-solid fa-chevron-right service-arrow" style="display:none"></i>
             </a>
             </div>
         </div>
@@ -783,6 +795,7 @@ letter-spacing:5px;
         </div>
 
         <!-- Kartu RS Juanda Kuningan -->
+                <div class="service-list">
         <div class="location-card">
             <!-- Gambar: Menggunakan Unsplash RS sebagai placeholder. Ganti dengan URL foto bangunan asli jika ada. -->
             <img src="https://rumahsakitjuanda.com/images/juanda/frontjuanda.jpg" alt="RS Juanda Kuningan" class="location-image">
@@ -836,6 +849,7 @@ letter-spacing:5px;
                 </a>
             </div>
         </div>
+        <div class="service-list">
 
         <!-- Konsultasi Telemedicine (Tetap dipertahankan di bawah) -->
         <div class="location-card" style="background: linear-gradient(135deg, var(--primary) 0%, #355341 100%); color: var(--white); margin-bottom: 0;">
