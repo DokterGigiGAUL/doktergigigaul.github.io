@@ -89,7 +89,7 @@
         }
 
        /* --- MAIN CONTENT --- */
-        .app-content { padding: 12px 24px 0; }
+        .app-content { padding: 12px 24px; }
 
         /* ========================================= */
         /* --- HERO SECTION BARU (SPLIT STYLE) --- */
@@ -652,13 +652,13 @@ letter-spacing:5px;
         }
 
     .service-list {
-        display:flex;
-        flex-direction: row;/*
     display: grid;
-    grid-template-columns: repeat(2, 1fr);*/
+    grid-template-columns: repeat(2, 1fr);*
     gap: 16px;
     }
-
+.service-card {
+margin-bottom: 0px;
+}
     .location-card {
     background: var(--white);
     border-radius: 24px;
@@ -666,7 +666,7 @@ letter-spacing:5px;
     box-shadow: var(--shadow-soft);
     margin-bottom: 24px;
     display: grid;
-    /*grid-template-columns: repeat(2, 1fr);*/
+    grid-template-columns: repeat(2, 1fr);
     gap: 16px;
                 align-content: flex-start;
 }
