@@ -10,6 +10,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+
     
     <style>
         /* --- SAGE GREEN APP PALETTE --- */
@@ -649,7 +651,14 @@ letter-spacing:5px;
             font-size: 2.4rem;
             line-height: 1.2;
         }
-}b
+
+    .service-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-bottom: 24px;
+}
+}
     </style>
 </head>
 <body>
@@ -721,7 +730,7 @@ letter-spacing:5px;
                     <div class="floating-card-pre">Layanan Praktik</div>
             <div class="schedule-title">
             <h2>Pilih layanan <span>spesialistik</span></h2>
-            <p class="schedule-desc">Klik kartu untuk menghubungi admin melalui WhatsApp</p>
+            <p class="schedule-desc">Setiap keluhan memiliki latar belakang yang berbeda. Pemeriksaan yang tepat membantu menentukan langkah yang sesuai dengan kondisi masing-masing pasien.</p>
         </div>
             <a href="https://wa.me/6287897772642" target="_blank" style="display:none;">Tanyakan masalah lain</a>
         <div class="service-list animate delay-2">
@@ -733,7 +742,7 @@ letter-spacing:5px;
                 </div>
                 <i class="fa-solid fa-chevron-right service-arrow"></i>
             </a>
-                    </div>
+                    
             <a href="https://wa.me/6287897772642" class="service-card">
                 <div class="service-icon"><i class="fa-solid fa-ribbon"></i></div>
                 <div class="service-info">
@@ -759,6 +768,7 @@ letter-spacing:5px;
                 </div>
                 <i class="fa-solid fa-chevron-right service-arrow"></i>
             </a>
+            </div>
         </div>
     </main>
 
