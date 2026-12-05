@@ -650,6 +650,104 @@ letter-spacing:5px;
     text-transform: uppercase;
     color: var(--text-muted);
 }
+
+/* --- SECTION TENTANG DOKTER --- */
+.about-section {
+    padding: 24px 0;
+    margin-top: 24px;
+    border-top: 1px solid rgba(0,0,0,0.05); /* Garis pemisah opsional */
+}
+
+.about-label {
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-bottom: 16px;
+}
+
+.about-title {
+    font-size: 2rem;
+    line-height: 1.15;
+    font-weight: 500;
+    color: var(--text-dark);
+    margin-bottom: 24px;
+    letter-spacing: -0.5px;
+}
+
+/* Placeholder Foto */
+.about-photo-placeholder {
+    width: 100%;
+    height: 200px;
+    border: 1.5px dashed var(--primary-light);
+    border-radius: 4px; /* Sudut sedikit melengkung sesuai gambar */
+    background-color: rgba(221, 234, 226, 0.2); /* Warna sage sangat muda */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-bottom: 24px;
+    padding: 16px;
+}
+
+.about-photo-placeholder .plus-icon {
+    font-size: 1.5rem;
+    color: var(--primary);
+    margin-bottom: 12px;
+    font-weight: 300;
+}
+
+.about-photo-placeholder .ph-text {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-bottom: 4px;
+}
+
+.about-photo-placeholder .ph-subtext {
+    font-size: 0.65rem;
+    color: var(--text-muted);
+    opacity: 0.7;
+}
+
+/* Teks Deskripsi */
+.about-desc-large {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: var(--primary); /* Menggunakan warna hijau sage gelap */
+    margin-bottom: 20px;
+}
+
+.about-desc-small {
+    font-size: 0.85rem;
+    line-height: 1.6;
+    color: var(--text-muted);
+    margin-bottom: 28px;
+}
+
+/* Tombol Atur Konsultasi */
+.btn-about-cta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--primary); /* Hijau tua */
+    color: var(--white);
+    padding: 16px 20px;
+    border-radius: 4px; /* Sesuai gambar, sudut tidak terlalu bulat */
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: background 0.3s;
+}
+
+.btn-about-cta:active {
+    background-color: #355341;
+}
+
+.btn-about-cta i {
+    font-size: 0.9rem;
+}
         
 @media screen and (min-width: 768px) {
 .app-container {
@@ -972,6 +1070,35 @@ margin-bottom: 0px;
             </div>
         </div>
 
+        <!-- TENTANG DOKTER SECTION -->
+        <section class="about-section animate delay-3">
+            <div class="about-label">Tentang Dokter</div>
+            
+            <h2 class="about-title">Penjelasan yang jernih.<br>Perawatan yang terarah.</h2>
+            
+            <!-- Placeholder Foto -->
+            <div class="about-photo-placeholder">
+                <i class="fa-solid fa-plus plus-icon"></i>
+                <div class="ph-text">Placeholder foto saat praktik</div>
+                <div class="ph-subtext">Ganti file practice-photo-placeholder.jpg dengan foto praktik kamu.</div>
+            </div>
+            
+            <!-- Deskripsi -->
+            <p class="about-desc-large">
+                Saya percaya pasien berhak memahami kondisi kesehatannya sendiri. Karena itu, setiap pemeriksaan perlu diikuti penjelasan yang menyeluruh, diagnosis yang dikomunikasikan dengan jelas, serta pilihan rencana perawatan yang dapat dipahami.
+            </p>
+            
+            <p class="about-desc-small">
+                Pengalaman klinis saya terutama mencakup penatalaksanaan manifestasi rongga mulut pada penyakit sistemik, termasuk kondisi autoimun dan perubahan fisiologis yang berkaitan dengan usia.
+            </p>
+            
+            <!-- Tombol -->
+            <a href="https://wa.me/6287897772642" target="_blank" class="btn-about-cta">
+                <span>Atur konsultasi</span>
+                <i class="fa-solid fa-arrow-up-right"></i>
+            </a>
+        </section>
+        
         <!-- GAME BANNER -->
         <div class="section-header animate delay-4" style="margin-top: 28px;">
             <div class="floating-card-pre">WONDER APP</div>
