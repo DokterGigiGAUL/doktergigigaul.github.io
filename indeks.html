@@ -653,7 +653,7 @@ letter-spacing:5px;
 
     .service-list {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);*
+    grid-template-columns: repeat(2, 1fr);
     gap: 16px;
     }
 .service-card {
@@ -665,13 +665,14 @@ margin-bottom: 0px;
     overflow: hidden;
     box-shadow: var(--shadow-soft);
     margin-bottom: 24px;
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    display:flex; flex-direction:column;
+    /*display: grid;
+    grid-template-columns: repeat(2, 1fr);*/
     gap: 16px;
                 align-content: flex-start;
 }
     .location-image {
-    height: 100%;}
+    /*height: 100%;*/}
     
 }
     </style>
@@ -793,7 +794,7 @@ margin-bottom: 0px;
     <section id="konsultasi" class="schedule-section animate delay-4">
         <div class="floating-card-pre">Lokasi Praktik</div>
         <div class="schedule-title">
-            <h2>Mau konsultasi di <span>mana?</span></h2>
+            <h2>Mau konsultasi <span>di mana?</span></h2>
             <p class="schedule-desc">Pilih rumah sakit terdekat untuk melihat jadwal poli dan membuat janji.</p>
         </div>
 
