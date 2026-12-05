@@ -533,7 +533,7 @@ letter-spacing:5px;
 
         /* --- BOTTOM NAVIGATION --- */
         .bottom-nav {
-            position: fixed; bottom: 0; width: 100%; /*max-width: 480px;*/
+            position: fixed; bottom: 0; width: 100%; max-width: 480px;
             background: rgba(255, 255, 255, 0.9);
             backdrop-filter: blur(15px); -webkit-backdrop-filter: blur(15px);
             display: flex; justify-content: space-around;
@@ -670,7 +670,7 @@ letter-spacing:5px;
 .about-title {
     font-size: 2rem;
     line-height: 1.15;
-    font-weight: 500;
+    font-weight: 800;
     color: var(--text-dark);
     margin-bottom: 24px;
     letter-spacing: -0.5px;
@@ -829,7 +829,9 @@ margin-bottom: 0px;
 .location-button .btn-booking {
     margin: 0; 
 }
-    
+         .bottom-nav {
+max-width: 768px;
+         }
 }
 
 
@@ -1072,6 +1074,7 @@ margin-bottom: 0px;
 
         <!-- TENTANG DOKTER SECTION -->
         <section class="about-section animate delay-3">
+            <div>
             <div class="about-label">Tentang Dokter</div>
             
             <h2 class="about-title">Penjelasan yang jernih.<br>Perawatan yang terarah.</h2>
@@ -1082,7 +1085,8 @@ margin-bottom: 0px;
                 <div class="ph-text">Placeholder foto saat praktik</div>
                 <div class="ph-subtext">Ganti file practice-photo-placeholder.jpg dengan foto praktik kamu.</div>
             </div>
-            
+            </div>
+            <div>
             <!-- Deskripsi -->
             <p class="about-desc-large">
                 Saya percaya pasien berhak memahami kondisi kesehatannya sendiri. Karena itu, setiap pemeriksaan perlu diikuti penjelasan yang menyeluruh, diagnosis yang dikomunikasikan dengan jelas, serta pilihan rencana perawatan yang dapat dipahami.
@@ -1097,6 +1101,7 @@ margin-bottom: 0px;
                 <span>Atur konsultasi</span>
                 <i class="fa-solid fa-arrow-up-right"></i>
             </a>
+            </div>
         </section>
         
         <!-- GAME BANNER -->
@@ -1113,14 +1118,15 @@ margin-bottom: 0px;
         <div style="height: 20px;"></div>
     </main>
     
-        <main class="app-content">
-<!-- EBOOK (HORIZONTAL SCROLL) -->
+  <!--      <main class="app-content">
+ EBOOK (HORIZONTAL SCROLL) 
         <div class="section-header animate delay-3">
             <div class="floating-card-pre">Ebook Gigital</div>
             <a href="https://desty.store/dentabook/products" target="_blank">Semua Ebook</a>
         </div>
         <div class="h-scroll animate delay-3">
-            <!-- Ebook 1 -->
+            -->
+            <!-- Ebook 1 
             <div class="ebook-item">
                 <div class="ebook-cover"><i class="fa-solid fa-book-medical"></i></div>
                 <div class="ebook-content">
@@ -1131,7 +1137,8 @@ margin-bottom: 0px;
                     </button>
                 </div>
             </div>
-            <!-- Ebook 2 -->
+            -->
+            <!-- Ebook 2 
             <div class="ebook-item">
                 <div class="ebook-cover"><i class="fa-solid fa-tooth"></i></div>
                 <div class="ebook-content">
@@ -1141,8 +1148,9 @@ margin-bottom: 0px;
                         <i class="fa-solid fa-cart-shopping"></i> Beli
                     </button>
                 </div>
-            </div>
-            <!-- Ebook 3 -->
+            </div> 
+            -->
+            <!-- Ebook 3 
             <div class="ebook-item">
                 <div class="ebook-cover"><i class="fa-solid fa-baby"></i></div>
                 <div class="ebook-content">
@@ -1153,7 +1161,8 @@ margin-bottom: 0px;
                     </button>
                 </div>
             </div>
-            <!-- Ebook 4 -->
+            -->
+            <!-- Ebook 4 
             <div class="ebook-item">
                 <div class="ebook-cover"><i class="fa-solid fa-circle-question"></i></div>
                 <div class="ebook-content">
@@ -1165,7 +1174,9 @@ margin-bottom: 0px;
                 </div>
             </div>
         </div>
-        </main>
+            
+        </main> 
+    -->
     <!-- BOTTOM NAVIGATION -->
     <nav class="bottom-nav">
         <a href="#" class="nav-item active">
@@ -1193,7 +1204,7 @@ margin-bottom: 0px;
 
 </div>
 
-<!-- POPUP MODAL EBOOK -->
+<!-- POPUP MODAL EBOOK 
 <div class="modal-overlay" id="ebookModal">
     <div class="modal-content">
         <button class="modal-close" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button>
@@ -1208,7 +1219,7 @@ margin-bottom: 0px;
         </a>
     </div>
 </div>
-
+-->
 <script>
     // Fungsi untuk membuka popup
     function openModal(title, desc) {
