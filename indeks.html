@@ -484,7 +484,7 @@ letter-spacing:5px;
         }
 
         .btn-booking {
-            width: 100%;
+            width: auto;
             background: var(--primary);
             color: var(--white);
             padding: 16px;
@@ -620,8 +620,8 @@ letter-spacing:5px;
     background-color: var(--bg-body); /* Menggunakan warna background sage green muda */
     padding: 48px 24px;
     text-align: center;
-    margin: 24px 0;
-    border-radius: var(--radius-lg); /* Opsional: jika ingin sudut melengkung */
+    margin: 24px -24px;
+    /*border-radius: var(--radius-lg);  Opsional: jika ingin sudut melengkung */
 }
 
 .quote-icon {
@@ -798,6 +798,7 @@ margin-bottom: 0px;
         grid-template-columns: repeat(2, 1fr);
         gap: 16px;
         align-items: stretch; /* Memastikan semua kartu dalam satu baris memiliki tinggi yang sama */
+        margin-bottom:24px;
     }
 
     .location-card {
@@ -806,7 +807,7 @@ margin-bottom: 0px;
         overflow: hidden;
         box-shadow: var(--shadow-soft);
         margin-bottom: 24px;
-        
+
         /* Tambahan Flexbox */
         display: flex;
         flex-direction: column; 
@@ -898,10 +899,10 @@ margin-bottom: 0px;
             </div>
         </section>
         
-        <!-- PESAN KUNCI -->
+        <!-- PESAN KUNCI 
         <div style="margin-top: 20px; padding: 12px; background: #FFF8E7; border-radius: 0px; border-left: 3px solid var(--accent); font-size: 0.8rem; font-weight: 500; color: #7A5F1E;" class="animate delay-1">
             <i class="fa-solid fa-quote-left"></i> Masalah kesehatan di dalam mulut, bukan cuma masalah gigi.
-        </div>
+        </div>-->
 
         <!-- QUOTATION SECTION -->
 <section class="quote-section animate delay-2">
@@ -996,7 +997,6 @@ margin-bottom: 0px;
                 
             </div>
             <div class="location-button">
-                <i class="fa-brands fa-whatsapp"></i>
                 <a href="https://wa.me/6287897772642?text=Halo%20dokter,%20saya%20ingin%20buat%20janji%20di%20RS%20Juanda%20Kuningan" target="_blank" class="btn-booking">
                     <i class="fa-brands fa-whatsapp" style="color:var(--white)"></i>
                     Buat Janji di RS Juanda
