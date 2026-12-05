@@ -614,6 +614,42 @@ letter-spacing:5px;
         .delay-2 { animation-delay: 0.2s; }
         .delay-3 { animation-delay: 0.3s; }
         .delay-4 { animation-delay: 0.4s; }
+
+/* --- SECTION QUOTATION --- */
+.quote-section {
+    background-color: var(--bg-body); /* Menggunakan warna background sage green muda */
+    padding: 48px 24px;
+    text-align: center;
+    margin: 24px 0;
+    border-radius: var(--radius-lg); /* Opsional: jika ingin sudut melengkung */
+}
+
+.quote-icon {
+    color: var(--primary);
+    font-size: 2rem;
+    margin-bottom: 16px;
+    display: inline-block;
+    opacity: 0.8;
+}
+
+.quote-text {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #4A5550; /* Warna teks abu-abu kehijauan gelap sesuai gambar */
+    font-weight: 400;
+    margin-bottom: 24px;
+    max-width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.quote-author {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--text-muted);
+}
         
 @media screen and (min-width: 768px) {
 .app-container {
@@ -769,12 +805,21 @@ margin-bottom: 0px;
             <i class="fa-solid fa-quote-left"></i> Masalah kesehatan di dalam mulut, bukan cuma masalah gigi.
         </div>
 
+        <!-- QUOTATION SECTION -->
+<section class="quote-section animate delay-2">
+    <i class="fa-solid fa-quote-left quote-icon"></i>
+    <p class="quote-text">
+        Pasien tidak hanya perlu tahu nama penyakitnya. Pasien juga perlu memahami apa artinya, apa yang bisa dilakukan, dan bagaimana langkah berikutnya.
+    </p>
+    <div class="quote-author">DRG. AGAM FERRY, SP.PM.</div>
+</section>
+        
         <!-- LAYANAN (VERTICAL LIST) -->
         <section id="layanan"></section>
         <div id="" class="section-header-label animate delay-2">
                     <div class="floating-card-pre">Layanan Praktik</div>
             <div class="schedule-title">
-            <h2>Pilih layanan <span>spesialistik</span></h2>
+            <h2>Keluhanmu perlu mendapat <span>kejelasan</span></h2>
             <p class="schedule-desc">Setiap keluhan memiliki latar belakang yang berbeda. Pemeriksaan yang tepat membantu menentukan langkah yang sesuai dengan kondisi masing-masing pasien.</p>
         </div>
             <a href="https://wa.me/6287897772642" target="_blank" style="display:none;">Tanyakan masalah lain</a>
@@ -908,7 +953,7 @@ margin-bottom: 0px;
     <main class="app-content">
         <!-- TESTIMONI -->
         <div class="animate delay-4" style="margin:16px 0 24px;"> 
-            <div class="floating-card-pre">Lokasi Praktik</div>
+            <div class="floating-card-pre">Testimoni pasien</div>
                 <div class="schedule-title">
                 <h2>Pasien asli. <span>Ulasan asli.</span></h2>
             </div>
