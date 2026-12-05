@@ -652,12 +652,17 @@ letter-spacing:5px;
         }
 
     .service-list {
-    /*display: grid; grid-template-columns: repeat(2, 1fr);*/
-    display: flex; flex-direction: column;
+    display: grid; grid-template-columns: repeat(2, 1fr);
+    /*display: flex; flex-direction: column;*/
     gap: 16px;
     }
 .service-card {
 margin-bottom: 0px;
+}
+    .location-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
 }
     .location-card {
     background: var(--white);
@@ -665,15 +670,17 @@ margin-bottom: 0px;
     overflow: hidden;
     box-shadow: var(--shadow-soft);
     margin-bottom: 24px;
-    display:flex; flex-direction:column;
-    /*display: grid;
-    grid-template-columns: repeat(2, 1fr);*/
+    /*display:flex; flex-direction:column;*/
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
     gap: 16px;
                 align-content: flex-start;
 }
     .location-image {
     /*height: 100%;*/}
+    .location-button{
     
+    }
 }
     </style>
 </head>
@@ -821,11 +828,12 @@ margin-bottom: 0px;
                         <span class="time">07.00 - 14.00</span>
                     </div>
                 </div>
-
+                <div class="location-button">
                 <a href="https://wa.me/6287897772642?text=Halo%20dokter,%20saya%20ingin%20buat%20janji%20di%20RS%20Juanda%20Kuningan" target="_blank" class="btn-booking">
                     Buat Janji di RS Juanda
                     <i class="fa-brands fa-whatsapp"></i>
                 </a>
+                </div>
             </div>
         </div>
 
