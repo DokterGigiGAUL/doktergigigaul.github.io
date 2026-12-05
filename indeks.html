@@ -473,8 +473,8 @@ letter-spacing:5px;
         .time-pill .day {
             padding: 8px 12px;
             border-radius: 50px;
-            background-color: var(--primary);
-            color:white;
+            background-color: var(--primary-soft);
+            color: var(--btn-sage-text);
         }
         
         .time-pill .time {
@@ -485,8 +485,8 @@ letter-spacing:5px;
 
         .btn-booking {
             width: 100%;
-            background: var(--btn-sage-light);
-            color: var(--btn-sage-text);
+            background: var(--primary-light);
+            color: var(--white);
             padding: 16px;
             border-radius: 12px;
             display: flex;
@@ -502,7 +502,7 @@ letter-spacing:5px;
         .btn-booking i {
             font-size: 1.2rem;
             /* Memberikan efek ikon WA garis luar */
-            -webkit-text-stroke: 1px var(--btn-sage-text);
+            -webkit-text-stroke: 1px var(--white);
             color: transparent;
         }
 
@@ -660,26 +660,48 @@ letter-spacing:5px;
 margin-bottom: 0px;
 }
     .location-list {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 16px;
-}
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+        align-items: stretch; /* Memastikan semua kartu dalam satu baris memiliki tinggi yang sama */
+    }
+
     .location-card {
-    background: var(--white);
-    border-radius: 24px;
-    overflow: hidden;
-    box-shadow: var(--shadow-soft);
-    margin-bottom: 24px;
-    /*display:flex; flex-direction:column;*/
-    display: grid;
-    /*grid-template-columns: repeat(2, 1fr);*/
-    gap: 16px;
-                align-content: flex-start;
-}
-    .location-image {
+        background: var(--white);
+        border-radius: 24px;
+        overflow: hidden;
+        box-shadow: var(--shadow-soft);
+        margin-bottom: 24px;
+        
+        /* Tambahan Flexbox */
+        display: flex;
+        flex-direction: column; 
+        height: 100%; /* Memaksa kartu mengisi tinggi grid */
+    }
+        .location-image {
     /*height: 100%;*/}
-    .location-button{
     
+    /* Pastikan button berada di paling bawah kartu */
+    .location-button {
+        padding: 0 24px 24px 24px; 
+        margin-top: auto; /* Mendorong tombol ke dasar kartu */
+    }        
+    .location-body {
+        padding: 24px;
+        flex: 1; /* Membuat body mengisi sisa ruang, mendorong tombol ke bawah */
+    }
+        /* Opsional: Menyesuaikan padding button bawaan jika ada */
+.location-button .btn-booking {
+    margin: 0; 
+}
+    
+}
+
+
+/* --- RESPONSIVE UNTUK MOBILE (TAMPILAN 1 KOLOM) --- */
+@media screen and (max-width: 767px) {
+    .location-list {
+        grid-template-columns: 1fr; /* Kembali ke 1 kolom di HP */
     }
 }
     </style>
@@ -831,9 +853,10 @@ margin-bottom: 0px;
                 
             </div>
             <div class="location-button">
+                <i class="fa-brands fa-whatsapp"></i>
                 <a href="https://wa.me/6287897772642?text=Halo%20dokter,%20saya%20ingin%20buat%20janji%20di%20RS%20Juanda%20Kuningan" target="_blank" class="btn-booking">
                     Buat Janji di RS Juanda
-                    <i class="fa-brands fa-whatsapp"></i>
+                    
                 </a>
                 </div>
         </div>
@@ -858,9 +881,10 @@ margin-bottom: 0px;
                 
             </div>
             <div class="location-button">
+                <i class="fa-brands fa-whatsapp"></i>
                 <a href="https://wa.me/6287897772642?text=Halo%20dokter,%20saya%20ingin%20buat%20janji%20di%20RS%20Mitra%20Plumbon%20Cirebon" target="_blank" class="btn-booking">
                     Buat Janji di RS Mitra Plumbon
-                    <i class="fa-brands fa-whatsapp"></i>
+                    
                 </a>
                 </div>
         </div>
