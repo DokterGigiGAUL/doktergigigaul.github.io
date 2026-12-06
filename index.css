@@ -876,6 +876,12 @@ letter-spacing:5px;
             box-shadow: 0 10px 25px rgba(0,0,0,0.1);
             z-index: 3;
         }
+.hero-desc {
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 24px;
+    line-height: 1.6;
+}
     .service-list {
     display: grid; grid-template-columns: repeat(2, 1fr);
     /*display: flex; flex-direction: column;*/
