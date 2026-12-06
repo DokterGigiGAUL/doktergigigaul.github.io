@@ -193,7 +193,13 @@
             padding-top: 24px;
             border: 1px solid var(--bg-body);
         }
-
+.hero-image-area2 {
+    position: absolute;
+    display: flex;
+    flex: 1;
+    align-items: flex-end;
+    bottom: 0;
+}
     .hero-image {
         max-width: 85%;
         /* max-width: 250px; */
@@ -206,14 +212,13 @@
         }
 
     .hero-image2 {
-        max-width: 85%;
-        /* max-width: 250px; */
+        max-width: 100%;
         object-fit: cover;
         object-position: top;
         display: block;
         max-height: 100%;
         position: fixed;
-        right: -60px;
+        right: -75px;
         z-index: -10;
         }
 
