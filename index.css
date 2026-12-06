@@ -823,6 +823,22 @@ margin-bottom: 0px;
          .bottom-nav {
 max-width: 768px;
          }
+        /* --- FOTO PRAKTIK --- */
+.about-photo-wrapper {
+    width: 100%;
+    margin-bottom: 24px;
+    border-radius: 4px;
+    overflow: hidden;
+    background: var(--primary-soft);
+}
+
+.about-photo {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    aspect-ratio: 4 / 3; /* Konsisten dengan dimensi width/height */
+}
 }
 
 
