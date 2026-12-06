@@ -668,7 +668,7 @@ letter-spacing:5px;
 }
 
 /* Placeholder Foto */
-.about-photo-placeholder {
+/*.about-photo-placeholder {
     width: 100%;
     height: 200px;
     border: 1.5px dashed var(--primary-light);
@@ -700,8 +700,24 @@ letter-spacing:5px;
     font-size: 0.65rem;
     color: var(--text-muted);
     opacity: 0.7;
+}*/
+
+/* --- FOTO PRAKTIK --- */
+.about-photo-wrapper {
+    width: 100%;
+    margin-bottom: 24px;
+    border-radius: 4px;
+    overflow: hidden;
+    background: var(--primary-soft);
 }
 
+.about-photo {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    aspect-ratio: 4 / 3; /* Konsisten dengan dimensi width/height */
+}
 /* Teks Deskripsi */
 .about-desc-large {
     font-size: 1.05rem;
