@@ -414,8 +414,8 @@ letter-spacing:5px;
         }
         
         .location-image {
-            /*width: 100%;
-            height: 140px;*/
+            width: 100%;
+            min-height: 240px;
                 aspect-ratio:4/3;
             object-fit: cover;
             display: block;
