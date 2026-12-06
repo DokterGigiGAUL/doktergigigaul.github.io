@@ -208,34 +208,31 @@
         display: block;
         max-height: 50%;
         position: fixed;
-        right: -40px;
+        right: -75px;
         }
 
     .hero-image2 {
-        max-width: 100%;
+        max-width: 90%;
         object-fit: cover;
         object-position: top;
         display: block;
-        max-height: 100%;
+        max-height: 90%;
         position: fixed;
-        right: -75px;
+        right: -60px;
         z-index: -10;
         }
 
         .floating-card {
             position: absolute;
-            bottom: 20px;
-            left: 20px;
+            top: 0;
+            left: 0;
             right: 20px;
-            background: var(--white);
             padding: 16px;
-            border-radius: 16px;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
             z-index: 3;
         }
 
         .floating-card-pre {
-            font-size: 0.6rem;
+            font-size: 0.5rem;
             font-weight: 700;
             color: var(--maroon);
             letter-spacing: 1px;
@@ -247,7 +244,7 @@
             display: flex;
             align-items: center;
             gap: 8px;
-            font-size: 1.1rem;
+            font-size: 0.9rem;
             font-weight: 800;
             color: var(--text-dark);
             margin-bottom: 4px;
@@ -259,7 +256,7 @@
         }
 
         .floating-card-desc {
-            font-size: 0.75rem;
+            font-size: 0.65rem;
             color: var(--text-muted);
         }
 
@@ -772,8 +769,8 @@ letter-spacing:5px;
 
 /* Jarak antar paragraf di halaman layanan */
 .page-text {
-    font-size: 0.95rem;
-    line-height: 1.7;
+    font-size: 1rem;
+    line-height: 1.5;
     color: var(--text-dark);
     margin-bottom: 16px;
 }
@@ -857,14 +854,16 @@ letter-spacing:5px;
     display: block;
     max-height: 100%;
     position: fixed;
-    right: -40px;
+    right: -50px;
     }
     .hero-image2 {
         object-fit: cover;
         object-position: bottom;
         display: block;
         height: 100%;
-        right: -30px;
+        position: fixed;
+    bottom: 0;
+    right: -75px;
 
     .hero-title {
             font-size: 2.4rem;
@@ -882,7 +881,7 @@ letter-spacing:5px;
             z-index: 3;
         }
 .hero-desc {
-    font-size: 0.85rem;
+    font-size: 0.75rem;
     color: rgba(255, 255, 255, 0.8);
     margin-bottom: 24px;
     line-height: 1.6;
