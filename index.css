@@ -193,6 +193,7 @@
             padding-top: 24px;
             border: 1px solid var(--bg-body);
         }
+
         .hero-image {
         max-width: 85%;
     /* max-width: 250px; */
@@ -202,6 +203,18 @@
     max-height: 50%;
             position: fixed;
     right: -40px;
+        }
+
+    .hero-image2 {
+        max-width: 85%;
+    /* max-width: 250px; */
+    object-fit: cover;
+    object-position: top;
+    display: block;
+    max-height: 85%;
+            position: fixed;
+    right: -60px;
+    z-index: -10;
         }
         /*
         .hero-image {
@@ -842,13 +855,21 @@ letter-spacing:5px;
             border: 1px solid var(--bg-body);
             }
 .hero-image {
-  /*  width: 120%;
-     max-width: 250px; */
+        max-width: 85%;
     object-fit: cover;
     object-position: top;
     display: block;
     max-height: 100%;
+    position: fixed;
+    right: -40px;
     }
+    .hero-image2 {
+        object-fit: cover;
+        object-position: bottom;
+        display: block;
+        height: 100%;
+        right: -30px;
+
     .hero-title {
             font-size: 2.4rem;
             line-height: 1.2;
