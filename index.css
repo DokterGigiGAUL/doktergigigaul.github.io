@@ -874,6 +874,7 @@ letter-spacing:5px;
             bottom: 20px;
             left: 20px;
             right: 20px;
+            top:0px!important;
             background: var(--white);
             padding: 16px;
             border-radius: 16px;
