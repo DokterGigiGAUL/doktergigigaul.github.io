@@ -194,37 +194,28 @@
             border: 1px solid var(--bg-body);
         }
 
-        .hero-image {
+    .hero-image {
         max-width: 85%;
-    /* max-width: 250px; */
-    object-fit: cover;
-    object-position: top;
-    display: block;
-    max-height: 50%;
-            position: fixed;
-    right: -40px;
+        /* max-width: 250px; */
+        object-fit: cover;
+        object-position: top;
+        display: block;
+        max-height: 50%;
+        position: fixed;
+        right: -40px;
         }
 
     .hero-image2 {
         max-width: 85%;
-    /* max-width: 250px; */
-    object-fit: cover;
-    object-position: top;
-    display: block;
-    max-height: 85%;
-            position: fixed;
-    right: -60px;
-    z-index: -10;
+        /* max-width: 250px; */
+        object-fit: cover;
+        object-position: top;
+        display: block;
+        max-height: 100%;
+        position: fixed;
+        right: -60px;
+        z-index: -10;
         }
-        /*
-        .hero-image {
-            width: 100%;
-            max-width: 250px;
-            object-fit: cover;
-            object-position: top;
-            display: block;
-            min-height: 200px;
-        }*/
 
         .floating-card {
             position: absolute;
@@ -874,7 +865,17 @@ letter-spacing:5px;
             font-size: 2.4rem;
             line-height: 1.2;
         }
-
+.floating-card {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            right: 20px;
+            background: var(--white);
+            padding: 16px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            z-index: 3;
+        }
     .service-list {
     display: grid; grid-template-columns: repeat(2, 1fr);
     /*display: flex; flex-direction: column;*/
