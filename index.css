@@ -272,8 +272,8 @@
         
         /* Label Khusus (Tambahan Anda) */
         .section-header-label {
-            margin-top: 28px;
-            margin-bottom: 16px;
+            padding-top: 24px;
+            padding-bottom: 24px;
         }
 
         /* --- HERO CARD --- */
