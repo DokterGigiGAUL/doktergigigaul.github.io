@@ -48,7 +48,7 @@ body {
     min-height: 100vh;
 }
 ul li {
-    line-height: 1.5rem;
+    line-height: 1.4rem;
 }
 /* =========================================================
    APP CONTAINER
@@ -1460,7 +1460,7 @@ ul li {
 .page-list li {
     margin-bottom: 10px;
     padding-left: 4px;
-      line-height:1.5rem;
+      line-height:1.4rem;
 }
 
 .case-gallery {
