@@ -1452,6 +1452,7 @@ body {
     margin-bottom: 24px;
     font-size: 0.95rem;
     color: var(--text-dark);
+   line-height:1.2;
 }
 
 .page-list li {
