@@ -541,7 +541,7 @@ body {
 
 /* =========================================================
    SECTION JADWAL
-   ========================================================= */
+
 .schedule-section {
     padding: 40px 24px;
     margin: 0;
@@ -680,6 +680,324 @@ body {
     font-size: 1.2rem;
     color: transparent;
     -webkit-text-stroke: 1px var(--white);
+}
+   ========================================================= */
+
+/* ========================================= */
+/* --- SECTION JADWAL (ESTETIK & MINIMALIS) --- */
+/* ========================================= */
+.schedule-section {
+    background-color: var(--bg-body);
+    padding: 40px 24px;
+    margin: 0;
+    border-top: 1px solid rgba(0,0,0,0.03);
+    border-bottom: 1px solid rgba(0,0,0,0.03);
+}
+
+.header-label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 12px;
+    display: inline-block;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.schedule-title h2 {
+    font-size: 1.75rem;
+    line-height: 1.2;
+    margin-bottom: 10px;
+    font-weight: 800;
+    color: var(--text-dark);
+}
+
+.schedule-title h2 span {
+    color: var(--primary);
+}
+
+.schedule-desc {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-bottom: 24px;
+    line-height: 1.5;
+}
+
+/* Grid Container */
+.location-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    align-items: stretch;
+}
+
+/* Kartu Lokasi */
+.location-card {
+    background: var(--white);
+    border-radius: var(--radius-lg); /* 24px */
+    overflow: hidden;
+    box-shadow: var(--shadow-soft);
+    border: 1px solid rgba(74, 109, 88, 0.08);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.location-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 32px rgba(74, 109, 88, 0.12);
+}
+
+/* Area Gambar Rasio 16:9 + Floating Badge */
+.location-image-wrapper {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background-color: var(--primary-soft);
+}
+
+.location-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.location-card:hover .location-image {
+    transform: scale(1.03);
+}
+
+/* Efek gradien halus di bagian bawah foto */
+.location-image-wrapper::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(26, 36, 29, 0.35) 0%, transparent 45%);
+    pointer-events: none;
+}
+
+.location-badge {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    z-index: 2;
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    color: var(--primary);
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 50px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Body Kartu */
+.location-body {
+    padding: 20px 22px 16px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.location-body h3 {
+    font-size: 1.15rem;
+    font-weight: 800;
+    margin-bottom: 14px;
+    color: var(--text-dark);
+    letter-spacing: -0.3px;
+}
+
+/* Informasi Alamat & Kontak */
+.location-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.meta-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.meta-icon {
+    color: var(--primary);
+    font-size: 0.9rem;
+    margin-top: 3px;
+    flex-shrink: 0;
+}
+
+.meta-text {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    line-height: 1.45;
+}
+
+.link-maps {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    color: var(--primary);
+    font-weight: 700;
+    text-decoration: none;
+    margin-left: 6px;
+    font-size: 0.75rem;
+    border-bottom: 1px dashed var(--primary-light);
+}
+
+.link-maps:hover {
+    color: var(--text-dark);
+}
+
+/* Baris Link Website & WA Ringkas */
+.meta-links-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-top: 4px;
+}
+
+.meta-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--text-dark);
+    text-decoration: none;
+    background: var(--app-bg);
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(0, 0, 0, 0.04);
+    transition: all 0.2s;
+}
+
+.meta-link i {
+    color: var(--primary);
+    font-size: 0.85rem;
+}
+
+.meta-link:hover {
+    background: var(--primary-soft);
+    color: var(--primary);
+}
+
+/* Kotak Jadwal Terpadu */
+.schedule-box {
+    background: var(--app-bg);
+    border: 1px solid rgba(74, 109, 88, 0.12);
+    border-radius: var(--radius-md); /* 16px */
+    padding: 14px 16px;
+    margin-top: auto;
+}
+
+.schedule-box-title {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--primary);
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.schedule-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px dashed rgba(0, 0, 0, 0.08);
+    gap: 8px;
+}
+
+.schedule-row:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.schedule-row:first-of-type {
+    padding-top: 2px;
+}
+
+.schedule-day {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    white-space: nowrap;
+}
+
+.schedule-times {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 6px;
+}
+
+.time-chip {
+    background: var(--primary-soft);
+    color: var(--btn-sage-text);
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 50px;
+    white-space: nowrap;
+}
+
+/* Tombol Booking */
+.location-button {
+    padding: 0 22px 22px;
+}
+
+.btn-booking {
+    width: 100%;
+    background: var(--primary);
+    color: var(--white);
+    padding: 14px 18px;
+    border-radius: var(--radius-sm); /* 12px */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-decoration: none;
+    box-shadow: 0 6px 16px rgba(74, 109, 88, 0.25);
+    transition: all 0.25s ease;
+}
+
+.btn-booking:hover {
+    background: #3B5847;
+    transform: translateY(-1px);
+}
+
+.btn-booking:active {
+    transform: scale(0.98);
+}
+
+.btn-booking i {
+    font-size: 1.15rem;
+    color: var(--white);
+    -webkit-text-stroke: 0;
+}
+
+/* Responsive Tablet / Desktop (768px ke atas sesuai app-container Anda) */
+@media screen and (min-width: 768px) {
+    .location-list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+
+    .location-card {
+        height: 100%;
+    }
 }
 
 /* =========================================================
