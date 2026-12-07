@@ -133,7 +133,8 @@ body {
     position: relative;
     z-index: 2;
     padding: 24px;
-    background-image: url("data:image/svg+xml,%3Csvg width='400' height='100' viewBox='0 0 400 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 50 L150 50 L160 30 L170 70 L180 50 L400 50' stroke='rgba(255,255,255,0.05)' stroke-width='2' fill='none'/%3E%3C/svg%3E");
+    /*background-image: url("data:image/svg+xml,%3Csvg width='400' height='100' viewBox='0 0 400 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 50 L150 50 L160 30 L170 70 L180 50 L400 50' stroke='rgba(255,255,255,0.05)' stroke-width='2' fill='none'/%3E%3C/svg%3E");*/
+    background-image: url("assets/background hero doktergigimulut.png");
     background-repeat: no-repeat;
     background-position: bottom center;
     background-size: 100%;
@@ -239,6 +240,9 @@ body {
     padding-top: 24px;
     background: var(--bg-warm);
     border: 1px solid var(--bg-body);
+    background-image: url(https://doktergigigaul.github.io/assets/background hero doktergigimulut.png);
+    border: 1px solid var(--bg-body);
+    background-size: contain;
 }
 
 .hero-image-area2 {
@@ -250,13 +254,13 @@ body {
 }
 
 .hero-image {
-    position: fixed;
-    right: -75px;
-    display: block;
-    max-width: 85%;
-    max-height: 50%;
+    max-width: 80%;
     object-fit: cover;
     object-position: top;
+    display: block;
+    max-height: 55%;
+    position: fixed;
+    right: -75px;
 }
 
 .hero-image2 {
@@ -272,7 +276,7 @@ body {
 
 .floating-card {
     position: absolute;
-    top: 20px;
+    top: 0px;
     left: 0;
     z-index: 3;
     padding: 16px;
