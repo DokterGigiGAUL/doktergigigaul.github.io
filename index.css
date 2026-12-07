@@ -824,6 +824,7 @@ letter-spacing:5px;
         line-height:1.5;
 }
 
+.layanan h2{font-size: 1.3rem; color: var(--primary); margin-bottom: 16px; font-weight:800;}
 @media screen and (min-width: 768px) {
 .app-container {
             width: 100%;
