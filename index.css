@@ -618,11 +618,11 @@ body {
     line-height: 1.4;
     color: var(--text-muted);
 }
-
-/* Tombol Booking */
+*/
+/* Tombol Booking 
 .location-button {
     padding: 0 24px 24px;
-    margin-top: auto; /* Memastikan posisi tombol selalu sejajar di dasar kartu */
+    margin-top: auto; /* Memastikan posisi tombol selalu sejajar di dasar kartu 
 }
 
 .location-button .btn-booking {
