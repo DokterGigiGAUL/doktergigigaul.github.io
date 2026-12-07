@@ -133,8 +133,7 @@ body {
     position: relative;
     z-index: 2;
     padding: 24px;
-    /*background-image: url("data:image/svg+xml,%3Csvg width='400' height='100' viewBox='0 0 400 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 50 L150 50 L160 30 L170 70 L180 50 L400 50' stroke='rgba(255,255,255,0.05)' stroke-width='2' fill='none'/%3E%3C/svg%3E");*/
-    background-image: url("assets/background hero doktergigimulut.png");
+    background-image: url("data:image/svg+xml,%3Csvg width='400' height='100' viewBox='0 0 400 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 50 L150 50 L160 30 L170 70 L180 50 L400 50' stroke='rgba(255,255,255,0.05)' stroke-width='2' fill='none'/%3E%3C/svg%3E");
     background-repeat: no-repeat;
     background-position: bottom center;
     background-size: 100%;
@@ -240,7 +239,7 @@ body {
     padding-top: 24px;
     background: var(--bg-warm);
     border: 1px solid var(--bg-body);
-    background-image: url(https://doktergigigaul.github.io/assets/background hero doktergigimulut.png);
+    background-image: url("/assets/background hero doktergigimulut.png");
     border: 1px solid var(--bg-body);
     background-size: contain;
 }
@@ -620,9 +619,10 @@ body {
     color: var(--text-muted);
 }
 
+/* Tombol Booking */
 .location-button {
-    margin-top: auto;
     padding: 0 24px 24px;
+    margin-top: auto; /* Memastikan posisi tombol selalu sejajar di dasar kartu */
 }
 
 .location-button .btn-booking {
@@ -692,7 +692,7 @@ body {
 /* ========================================= */
 .schedule-section {
     background-color: var(--bg-body);
-    padding: 40px 24px;
+    padding: 24px 24px;
     margin: 0;
     border-top: 1px solid rgba(0,0,0,0.03);
     border-bottom: 1px solid rgba(0,0,0,0.03);
@@ -732,7 +732,8 @@ body {
     display: grid;
     grid-template-columns: 1fr;
     gap: 20px;
-    align-items: stretch;
+    align-items: stretch; /* Memaksa semua item grid setinggi baris tertinggi */
+    grid-auto-rows: 1fr;   /* Menyamakan tinggi tiap baris grid */
 }
 
 /* Kartu Lokasi */
@@ -744,6 +745,7 @@ body {
     border: 1px solid rgba(74, 109, 88, 0.08);
     display: flex;
     flex-direction: column;
+    height: 100%; /* Mengisi penuh tinggi track grid */
     transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
@@ -804,7 +806,7 @@ body {
 /* Body Kartu */
 .location-body {
     padding: 20px 22px 16px;
-    flex: 1;
+    flex: 1; /* Mendorong .schedule-box dan .location-button agar selaras di bawah */
     display: flex;
     flex-direction: column;
 }
@@ -899,7 +901,7 @@ body {
     border: 1px solid rgba(74, 109, 88, 0.12);
     border-radius: var(--radius-md); /* 16px */
     padding: 14px 16px;
-    margin-top: auto;
+    margin-top: auto; /* Menempel rapi di bagian bawah .location-body */
 }
 
 .schedule-box-title {
@@ -997,13 +999,13 @@ body {
     .location-list {
         grid-template-columns: repeat(2, 1fr);
         gap: 16px;
+        grid-auto-rows: 1fr;
     }
 
     .location-card {
         height: 100%;
     }
 }
-
 /* =========================================================
    TESTIMONI
    ========================================================= */
