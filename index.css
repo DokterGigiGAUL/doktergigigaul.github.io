@@ -239,7 +239,7 @@ body {
     padding-top: 24px;
     background: var(--bg-warm);
     border: 1px solid var(--bg-body);
-    background-image: url("/assets/background hero doktergigimulut.png");
+    background-image: url("/assets/background-hero-doktergigimulut.png");
     border: 1px solid var(--bg-body);
     background-size: contain;
 }
