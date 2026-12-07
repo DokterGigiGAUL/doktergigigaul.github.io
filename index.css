@@ -516,6 +516,52 @@ letter-spacing:5px;
         .testi-user strong { font-size: 0.8rem; }
         .testi-user span { font-size: 0.7rem; color: var(--text-muted); }
 
+/* --- TESTIMONI SLIDER (SLIDE LEFT EFFECT) --- */
+.testimonial-slider-container {
+    position: relative;
+    width: 100%;
+    overflow: hidden; /* Menyembunyikan slide yang ada di luar area */
+    border-radius: var(--radius-md);
+    margin-bottom: 16px;
+}
+
+.testimonial-track {
+    display: flex;
+    /* Transisi geser yang halus */
+    transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1); 
+    width: 100%;
+}
+
+.testimonial-slide {
+    min-width: 100%; /* Memaksa tiap slide selebar container */
+    box-sizing: border-box;
+}
+
+/* Indikator Titik (Dots) */
+.testimonial-dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.testimonial-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--primary-light);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    opacity: 0.5;
+}
+
+.testimonial-dot.active {
+    background: var(--primary);
+    opacity: 1;
+    width: 20px;
+    border-radius: 10px;
+}
+
         /* --- GAME BANNER --- */
         .game-banner {
             background: url('https://images.unsplash.com/photo-1551103782-8ab07afd45c1?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80') center/cover;
