@@ -701,13 +701,22 @@ letter-spacing:5px;
     border-top: 1px solid rgba(0,0,0,0.05); /* Garis pemisah opsional */
 }
 
-.about-label {
+/*.about-label {
     font-size: 0.65rem;
     font-weight: 700;
     letter-spacing: 1.5px;
     text-transform: uppercase;
     color: var(--text-muted);
     margin-bottom: 16px;
+}*/
+
+.about-Label{
+font-size: 0.5rem;
+    font-weight: 700;
+    color: var(--maroon);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
 }
 
 .about-title {
@@ -760,7 +769,7 @@ letter-spacing:5px;
     margin-bottom: 24px;
     border-radius: 4px;
     overflow: hidden;
-    background: var(--primary-soft);
+    /*background: var(--primary-soft);*/
 }
 
 .about-photo {
@@ -987,7 +996,7 @@ max-width: 768px;
     margin-bottom: 24px;
     border-radius: 4px;
     overflow: hidden;
-    background: var(--primary-soft);
+    /*background: var(--primary-soft);*/
 }
 
 .about-photo {
