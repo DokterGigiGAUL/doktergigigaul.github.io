@@ -1454,12 +1454,13 @@ ul li {
     margin-bottom: 24px;
     font-size: 0.95rem;
     color: var(--text-dark);
-   line-height:1.2;
+
 }
 
 .page-list li {
     margin-bottom: 10px;
     padding-left: 4px;
+      line-height:1.5rem;
 }
 
 .case-gallery {
