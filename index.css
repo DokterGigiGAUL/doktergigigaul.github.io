@@ -695,6 +695,13 @@ letter-spacing:5px;
 }
 
 /* --- SECTION TENTANG DOKTER --- */
+.abot-wrapper{
+display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    align-items: stretch;
+    margin-bottom: 24px;
+}
 .about-section {
     padding: 24px 0;
     margin-top: 24px;
