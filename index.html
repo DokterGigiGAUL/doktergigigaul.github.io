@@ -417,7 +417,7 @@
     </section>
 
     <main class="app-content">
-        <!-- TESTIMONI -->
+        <!-- TESTIMONI 
         <div class="animate delay-4" style="margin:16px 0 24px;"> 
             <div class="floating-card-pre">Testimoni pasien</div>
                 <div class="schedule-title">
@@ -436,18 +436,82 @@
                     <span>Brebes</span>
                 </div>
             </div>
+        </div> -->
+
+                <!-- SLIDER CONTAINER -->
+        <div class="testimonial-slider-container animate delay-4" id="testimonialSlider">
+            
+            <!-- Track untuk menggeser slide -->
+            <div class="testimonial-track" id="testimonialTrack">
+                <!-- Slide 1 -->
+                <div class="testimonial-slide">
+                    <div class="testi-card">
+                        <div class="testi-stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testi-text">"Awalnya sulit mencari dokter gigi spesialis penyakit mulut di daerah saya. Konsultasi online sangat membantu sekali untuk mengatasi permasalahan kesehatan mulut yang ada."</p>
+                        <div class="testi-user">
+                            <div class="testi-avatar">G</div>
+                            <div>
+                                <strong>Gusmiyani</strong><br>
+                                <span>Brebes</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="testimonial-slide">
+                    <div class="testi-card">
+                        <div class="testi-stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testi-text">"Sariawan saya tidak kunjung sembuh lebih dari sebulan. Setelah konsultasi, dijelaskan dengan detail kemungkinan penyebabnya dan alhamdulillah sekarang sudah membaik."</p>
+                        <div class="testi-user">
+                            <div class="testi-avatar">A</div>
+                            <div>
+                                <strong>Ahmad</strong><br>
+                                <span>Cirebon</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="testimonial-slide">
+                    <div class="testi-card">
+                        <div class="testi-stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testi-text">"Pelayanannya sangat ramah. Dokter menjelaskan kondisi mulut saya yang ternyata berkaitan dengan penyakit diabetes yang sedang saya alami. Sangat informatif."</p>
+                        <div class="testi-user">
+                            <div class="testi-avatar">S</div>
+                            <div>
+                                <strong>Siti</strong><br>
+                                <span>Kuningan</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div> <!-- End of Track -->
+
+            <!-- Indikator Titik Navigasi -->
+            <div class="testimonial-dots" id="testimonialDots">
+                <!-- Titik akan dibuat otomatis oleh Javascript -->
+            </div>
+
         </div>
 
         <!-- TENTANG DOKTER SECTION -->
         <section class="about-section animate delay-3">
-            <div>
             <div class="about-label">Tentang</div>
-            
-            <h2 class="schedule-title">Di balik layanan dan <span>kredensial</span></h2>
-            
+
 <!-- Foto Praktik -->
                 <div class="about-wrapper">
 <div class="about-photo-wrapper" style="margin-bottom:16px;">
+                <div class="schedule-title">
+            <h2>Di balik layanan dan <span>kredensial</span></h2>
+            </div>
     <img 
         src="assets/praktek-drg-agam-sppm.jpeg" 
         alt="drg. Agam Ferry Erwana, Sp.PM sedang memeriksa pasien di RS Juanda Kuningan" 
@@ -457,8 +521,7 @@
         height="600"
     >
 </div>
-            </div>
-            <div>
+                    <div>
             <!-- Deskripsi -->
             <p class="about-desc-large">
                 Saya percaya pasien perlu dan berhak memahami kondisi kesehatannya sendiri. Karena itu, setiap pemeriksaan perlu penjelasan yang menyeluruh, diagnosis yang dikomunikasikan dengan jelas, serta pilihan rencana perawatan yang dapat dipahami.
@@ -613,6 +676,74 @@
         }
     });
 </script>
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const track = document.getElementById('testimonialTrack');
+        const sliderContainer = document.getElementById('testimonialSlider');
+        
+        if (track && sliderContainer) {
+            const slides = track.querySelectorAll('.testimonial-slide');
+            const dotsContainer = document.getElementById('testimonialDots');
+            let currentSlide = 0;
+            const slideInterval = 4000; // 4 detik
+            let slideTimer;
 
+            // 1. Buat Titik Navigasi
+            slides.forEach((_, index) => {
+                const dot = document.createElement('div');
+                dot.classList.add('testimonial-dot');
+                if (index === 0) dot.classList.add('active');
+                
+                dot.addEventListener('click', () => {
+                    goToSlide(index);
+                    resetTimer(); 
+                });
+                
+                dotsContainer.appendChild(dot);
+            });
+
+            const dots = dotsContainer.querySelectorAll('.testimonial-dot');
+
+            // 2. Fungsi Menggeser (Slide Left)
+            function goToSlide(index) {
+                // Hitung posisi X (index * -100%)
+                const translateX = -(index * 100);
+                
+                // Terapkan transform ke track
+                track.style.transform = `translateX(${translateX}%)`;
+
+                // Update status dot aktif
+                dots.forEach(dot => dot.classList.remove('active'));
+                dots[index].classList.add('active');
+                
+                currentSlide = index;
+            }
+
+            // 3. Fungsi Slide Berikutnya
+            function nextSlide() {
+                // Jika sudah di slide terakhir, kembali ke awal (0)
+                let nextIndex = (currentSlide + 1) % slides.length;
+                goToSlide(nextIndex);
+            }
+
+            // 4. Auto-play
+            function startTimer() {
+                slideTimer = setInterval(nextSlide, slideInterval);
+            }
+
+            // 5. Reset Timer (saat dot diklik manual)
+            function resetTimer() {
+                clearInterval(slideTimer);
+                startTimer();
+            }
+
+            startTimer();
+
+            // Hentikan sejenak saat di-hover (opsional)
+            sliderContainer.addEventListener('mouseenter', () => clearInterval(slideTimer));
+            sliderContainer.addEventListener('mouseleave', startTimer);
+        }
+    });
+</script>
 </body>
 </html>
