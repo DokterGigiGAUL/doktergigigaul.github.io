@@ -1405,9 +1405,10 @@ ul li {
 
 .about-desc-large {
     margin-bottom: 20px;
-    font-size: 1.05rem;
+    font-size: 0.95rem;
     line-height: 1.6;
     color: var(--primary);
+   font-weight:600;
 }
 
 .about-desc-small {
