@@ -1619,6 +1619,21 @@ ul li {
 }
 
 /* =========================================================
+   AUTHOR AVATAR (Artikel)
+   ========================================================= */
+.author-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: top center;
+    border: 2px solid var(--primary-soft);
+    box-shadow: 0 2px 6px rgba(74, 109, 88, 0.15);
+    flex-shrink: 0;
+    background: var(--primary-soft);
+}
+
+/* =========================================================
    RESPONSIVE — TABLET & DESKTOP (≥768px)
    ========================================================= */
 @media screen and (min-width: 768px) {
