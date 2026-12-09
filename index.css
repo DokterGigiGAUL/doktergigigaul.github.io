@@ -27,6 +27,12 @@
     --radius-sm: 12px;
     --shadow: 0 8px 24px rgba(74, 109, 88, 0.08);
     --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.05);
+
+    /* Header & Paragraph Font Size */
+    --h1: 2rem;
+    --h2: 1.8rem;
+    --paragraf: 0.9rem;
+    --line-height: 1.5rem;
 }
 
 /* =========================================================
