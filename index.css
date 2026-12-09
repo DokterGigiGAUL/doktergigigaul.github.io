@@ -1147,17 +1147,21 @@ ul li {
    ========================================================= */
 .bottom-nav {
     position: fixed;
-    bottom: 0;
+    bottom: 10px;
+    margin: 0 auto;
+    right: 0;
+    left: 0;
     z-index: 1000;
     display: flex;
     justify-content: space-around;
     width: 100%;
-    max-width: 480px;
-    padding: 12px 10px 20px;
+    max-width: 90%;
+    padding: 12px;
     background: rgba(255, 255, 255, 0.9);
     backdrop-filter: blur(15px);
     -webkit-backdrop-filter: blur(15px);
     border-top: 1px solid rgba(0, 0, 0, 0.05);
+    border-radius: 50px;
 }
 
 .nav-item {
@@ -1623,7 +1627,7 @@ ul li {
 
     /* Bottom Nav */
     .bottom-nav {
-        max-width: 768px;
+        max-width: 718px;
     }
 }
 
