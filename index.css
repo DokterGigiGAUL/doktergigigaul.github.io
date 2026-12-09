@@ -416,7 +416,7 @@ ul li {
     background: var(--white);
     color: inherit;
     text-decoration: none;
-    border: 1px solid rgba(0, 0, 0, 0.02);
+    border: 1px solid var(--primary-soft);
     border-radius: var(--radius-md);
     box-shadow: var(--shadow);
     transition: transform 0.2s;
@@ -567,10 +567,11 @@ ul li {
 }
 
 .schedule-title h2 {
-    margin-bottom: 12px;
+    margin-bottom: 8px;
     font-size: 1.8rem;
     font-weight: 800;
     line-height: 1.1;
+    color: var(--text-dark);
 }
 
 .schedule-title h2 span {
@@ -704,17 +705,17 @@ ul li {
     font-size: 0.75rem;
     font-weight: 700;
     color: var(--primary);
-    margin-bottom: 12px;
+    margin-bottom: 8px;
     display: inline-block;
     letter-spacing: 4px;
     text-transform: uppercase;
 }
 
 .schedule-title h2 {
-    font-size: 1.75rem;
-    line-height: 1.2;
-    margin-bottom: 10px;
+    margin-bottom: 4px;
+    font-size: 1.8rem;
     font-weight: 800;
+    line-height: 1.1;
     color: var(--text-dark);
 }
 
@@ -1536,12 +1537,12 @@ ul li {
 
     .hero-title {
         font-size: 2.4rem;
-        line-height: 1.2;
+        line-height: 1.1;
     }
 
     .hero-desc {
         margin-bottom: 24px;
-        font-size: 0.75rem;
+        font-size: 0.85rem;
         line-height: 1.6;
         color: rgba(255, 255, 255, 0.8);
     }
@@ -1560,7 +1561,7 @@ ul li {
 
     .hero-image {
         position: fixed;
-        right: -50px;
+        right: -55px;
         display: block;
         max-width: 85%;
         max-height: 100%;
