@@ -1371,7 +1371,7 @@ ul li {
    ========================================================= */
 .about-section {
     margin-top: 24px;
-    padding: 24px 0;
+    padding: 24px;
     border-top: 1px solid rgba(0, 0, 0, 0.05);
 }
 
