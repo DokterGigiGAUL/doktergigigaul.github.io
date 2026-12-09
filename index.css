@@ -808,7 +808,7 @@ ul li {
 
 /* Body Kartu */
 .location-body {
-    padding: 20px 22px 16px;
+    padding: 24px 24px 16px;
     flex: 1; /* Mendorong .schedule-box dan .location-button agar selaras di bawah */
     display: flex;
     flex-direction: column;
