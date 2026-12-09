@@ -29,8 +29,9 @@
     --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.05);
 
     /* Header & Paragraph Font Size */
-    --h1: 2rem;
-    --h2: 1.8rem;
+    --title: 2rem;
+    --subheader: 1.8rem;
+    --subtitle: 1rem;
     --paragraf: 0.9rem;
     --line-height: 1.5rem;
 }
