@@ -291,9 +291,9 @@ ul li {
 
 .floating-card-pre {
     margin-bottom: 8px;
-    font-size: 0.5rem;
+    font-size: 0.65rem;
     font-weight: 700;
-    letter-spacing: 1px;
+    letter-spacing: 2px;
     text-transform: uppercase;
     color: var(--maroon);
 }
@@ -616,7 +616,7 @@ ul li {
 
 .location-body h3 {
     margin-bottom: 8px;
-    font-size: 1.5rem;
+    font-size: var(--line-height);
     color: var(--text-dark);
 }
 
@@ -820,7 +820,7 @@ ul li {
 }
 
 .location-body h3 {
-    font-size: 1.15rem;
+    font-size: var(--header);
     font-weight: 800;
     margin-bottom: 14px;
     color: var(--text-dark);
@@ -1380,15 +1380,6 @@ ul li {
     border-top: 1px solid rgba(0, 0, 0, 0.05);
 }
 
-.about-label {
-    margin-bottom: 8px;
-    font-size: 0.5rem;
-    font-weight: 700;
-    letter-spacing: 1px;
-    text-transform: uppercase;
-    color: var(--maroon);
-}
-
 .about-title {
     margin-bottom: 24px;
     font-size: 1.8rem;
@@ -1587,6 +1578,9 @@ ul li {
         box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
     }
 
+    .floating-card-pre {
+    font-size: 0.75rem;
+    }
     /* Layanan */
     .service-list {
         display: grid;
