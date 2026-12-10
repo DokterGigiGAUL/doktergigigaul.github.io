@@ -1,6 +1,4 @@
-/* =========================================================
-   SAGE GREEN APP PALETTE
-   ========================================================= */
+/* ===== SAGE GREEN APP PALETTE ===== */
 :root {
     /* Base Colors */
     --bg-body: #E8EEE9;
@@ -11,9 +9,10 @@
     --accent: #C2A77C;
     --text-dark: #1A241D;
     --text-muted: #6B7C71;
-    --white: #FFFFFF;
+    --white: rgba(255, 255, 255, 0.8);
     --black: #111111;
     --maroon: #A85D5D;
+    --darkgoldenrod:#B8860B;
 
     /* Section Jadwal */
     --bg-warm: #FCFAF5;
@@ -27,24 +26,19 @@
     --radius-sm: 12px;
     --shadow: 0 8px 24px rgba(74, 109, 88, 0.08);
     --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.05);
+    --box-shadow: 0 10px 20px rgba(74, 109, 88, 0.2);
 
     /* Header & Paragraph Font Size */
-    --title: 2rem;
-    --subheader: 1.8rem;
-    --subtitle: 1rem;
+    --title: 2.4rem;
+    --header: 2rem;
+    --subtitle: 0.9rem;
+    --subheader:1.8rem;
     --paragraf: 0.9rem;
     --line-height: 1.5rem;
 }
 
-/* =========================================================
-   RESET & BASE
-   ========================================================= */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    -webkit-tap-highlight-color: transparent;
-}
+/* ===== RESET & BASE ===== */
+* {margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent;}
 
 body {
     font-family: 'Inter', sans-serif;
@@ -82,10 +76,8 @@ ul li {
     justify-content: space-between;
     align-items: center;
     padding: 12px 24px 0;
-    background: rgba(247, 249, 248, 0.85);
+    background: var(--app-bg);
     backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border-bottom: 0 solid rgba(0, 0, 0, 0.03);
 }
 
 .user-greeting {
@@ -93,13 +85,20 @@ ul li {
     flex-direction: column;
 }
 
-.user-greeting span {
+/*.user-greeting span {
     font-size: 0.8rem;
     color: var(--text-muted);
 }
+*/
+
+.user-greeting i {
+    font-size: 0.9rem;
+    vertical-align: middle;
+    padding-right: 4px;
+}
 
 .user-greeting strong {
-    font-size: 1.1rem;
+    font-size: 1.2rem;
     font-weight: 800;
     color: var(--primary);
 }
@@ -129,12 +128,12 @@ ul li {
     display: flex;
     flex-direction: column;
     position: relative;
-    margin-bottom: 20px;
+    margin-bottom: 24px;
     background: var(--primary);
     color: var(--white);
     border-radius: var(--radius-lg);
     overflow: hidden;
-    box-shadow: 0 10px 20px rgba(74, 109, 88, 0.2);
+    box-shadow: var(--box-shadow);
 }
 
 .hero-text-area {
@@ -142,7 +141,7 @@ ul li {
     position: relative;
     z-index: 2;
     padding: 24px;
-    background-image: url("data:image/svg+xml,%3Csvg width='400' height='100' viewBox='0 0 400 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 50 L150 50 L160 30 L170 70 L180 50 L400 50' stroke='rgba(255,255,255,0.05)' stroke-width='2' fill='none'/%3E%3C/svg%3E");
+    /*background-image: url("data:image/svg+xml,%3Csvg width='400' height='100' viewBox='0 0 400 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 50 L150 50 L160 30 L170 70 L180 50 L400 50' stroke='rgba(255,255,255,0.05)' stroke-width='2' fill='none'/%3E%3C/svg%3E");*/
     background-repeat: no-repeat;
     background-position: bottom center;
     background-size: 100%;
@@ -153,9 +152,9 @@ ul li {
     align-items: center;
     gap: 10px;
     margin-bottom: 16px;
-    font-size: 0.65rem;
+    font-size: 0.8rem;
     font-weight: 700;
-    letter-spacing: 1px;
+    letter-spacing: 1.5px;
     text-transform: uppercase;
     color: var(--primary-light);
 }
@@ -170,7 +169,7 @@ ul li {
 
 .hero-title {
     margin-bottom: 16px;
-    font-size: 2rem;
+    font-size: var(--header);
     font-weight: 800;
     line-height: 1.2;
     letter-spacing: -0.5px;
@@ -180,7 +179,7 @@ ul li {
     margin-bottom: 24px;
     font-size: 0.85rem;
     line-height: 1.6;
-    color: rgba(255, 255, 255, 0.8);
+    color: var(--white);
 }
 
 .hero-buttons {
@@ -197,26 +196,26 @@ ul li {
     gap: 8px;
     padding: 12px 10px;
     border-radius: 50px;
-    font-size: 0.8rem;
-    font-weight: 700;
+    font-size: 0.85rem;
+    font-weight: 400;
     text-decoration: none;
     transition: all 0.3s;
 }
 
 .btn-hero-primary {
-    background: var(--accent);
+    background: var(--darkgoldenrod);
     color: var(--white);
 }
 
 .btn-hero-primary:active {
-    background: #8F4D4D;
+    background: var(--darkgoldenrod);
     transform: scale(0.98);
 }
 
 .btn-hero-outline {
     background: transparent;
     color: var(--white);
-    border: 1px solid rgba(255, 255, 255, 0.3);
+    border: 2px solid rgba(255, 255, 255, 0.3);
 }
 
 .btn-hero-outline:active {
@@ -232,11 +231,11 @@ ul li {
     color: rgba(255, 255, 255, 0.7);
 }
 
-.dot-green {
+.dot {
     width: 8px;
     height: 8px;
     border-radius: 50%;
-    background: darkseagreen;
+    background: darkgoldenrod;
 }
 
 .hero-image-area {
@@ -418,7 +417,6 @@ ul li {
     display: flex;
     align-items: flex-start;
     gap: 16px;
-    margin-bottom: 16px;
     padding: 16px;
     background: var(--white);
     color: inherit;
@@ -575,7 +573,7 @@ ul li {
 
 .schedule-title h2 {
     margin-bottom: 8px;
-    font-size: 1.8rem;
+    font-size: var(--subheader);
     font-weight: 800;
     line-height: 1.1;
     color: var(--text-dark);
@@ -720,7 +718,7 @@ ul li {
 
 .schedule-title h2 {
     margin-bottom: 4px;
-    font-size: 1.8rem;
+    font-size: var(--header);
     font-weight: 800;
     line-height: 1.1;
     color: var(--text-dark);
@@ -1531,14 +1529,7 @@ ul li {
    ========================================================= */
 @media screen and (min-width: 768px) {
     .app-container {
-        width: 100%;
         max-width: 768px;
-        min-height: 100vh;
-        position: relative;
-        background-color: var(--app-bg);
-        box-shadow: 0 0 40px rgba(0, 0, 0, 0.1);
-        overflow-x: hidden;
-        padding-bottom: 90px;
     }
 
     /* Hero */
@@ -1547,15 +1538,8 @@ ul li {
     }
 
     .hero-title {
-        font-size: 2.4rem;
+       font-size: var(--title);
         line-height: 1.1;
-    }
-
-    .hero-desc {
-        margin-bottom: 24px;
-        font-size: 0.85rem;
-        line-height: 1.6;
-        color: rgba(255, 255, 255, 0.8);
     }
 
     .hero-image-area {
