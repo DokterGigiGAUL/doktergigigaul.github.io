@@ -1614,7 +1614,6 @@ ul li {
 .warning-card strong {
     font-size: 0.85rem;
     color: var(--maroon);
-    display: block;
     margin-bottom: 4px;
 }
 
