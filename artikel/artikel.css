@@ -146,7 +146,7 @@
 }
 
 .article-featured-body {
-    padding: 20px 22px 22px;
+    padding: 24px;
 }
 
 .article-featured-title {
@@ -162,7 +162,7 @@
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    padding: 24px;
+    padding: 12px 18px;
     background: var(--primary);
     color: var(--white);
     font-size: 0.9rem;
@@ -200,7 +200,7 @@
     display: flex;
     align-items: center;
     gap: 16px;
-    padding: 16px;
+    padding: 0px;
     text-decoration: none;
     color: inherit;
     border-bottom: 1px dashed rgba(0, 0, 0, 0.08);
@@ -250,12 +250,14 @@
     -webkit-line-clamp: 2;
     -webkit-box-orient: vertical;
     overflow: hidden;
+       padding: 16px;
 }
 
 .article-compact-arrow {
     color: var(--primary-light);
     font-size: 0.9rem;
     flex-shrink: 0;
+   padding-right:16px;
     transition: transform 0.2s ease, color 0.2s ease;
 }
 
@@ -266,7 +268,7 @@
 
 /* ---------- Tombol Lihat Semua ---------- */
 .article-preview-footer {
-    margin-top: 20px;
+    margin-top: 24px;
     text-align: center;
 }
 
@@ -274,7 +276,7 @@
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    padding: 24px;
+    padding: 12px 18px;
     background: var(--primary);
     color: var(--white);
     text-decoration: none;
