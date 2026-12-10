@@ -1,0 +1,87 @@
+/* =========================================================
+   HALAMAN LAYANAN (tambahan)
+   ========================================================= */
+.page-text {
+    margin-bottom: 16px;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: var(--text-dark);
+}
+
+.page-list {
+    margin-left: 20px;
+    margin-bottom: 24px;
+    font-size: 0.95rem;
+    color: var(--text-dark);
+
+}
+
+.page-list li {
+    margin-bottom: 10px;
+    padding-left: 4px;
+      line-height:1.4rem;
+}
+
+.case-gallery {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+    padding-bottom: 12px;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.case-gallery::-webkit-scrollbar {
+    display: none;
+}
+
+.case-image {
+    min-width: 240px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: var(--radius-sm);
+    box-shadow: var(--shadow);
+}
+
+.cta-box {
+    margin-top: 32px;
+    margin-bottom: 24px;
+    padding: 24px;
+    background: var(--primary-soft);
+    text-align: center;
+    border-radius: var(--radius-lg);
+}
+
+.cta-box h3 {
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+    color: var(--primary);
+}
+
+.cta-box p {
+    margin-bottom: 20px;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: var(--text-dark);
+}
+
+.layanan h2 {
+    margin-bottom: 16px;
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: var(--primary);
+}
+
+/* =========================================================
+   RESPONSIVE — TABLET & DESKTOP (≥768px)
+   ========================================================= */
+@media screen and (min-width: 768px) {
+
+}
+
+/* =========================================================
+   RESPONSIVE — MOBILE (<768px)
+   ========================================================= */
+@media screen and (max-width: 767px) {
+
+}
