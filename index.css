@@ -1752,6 +1752,191 @@ ul li {
 }
 
 /* =========================================================
+   ARTIKEL PREVIEW — HYBRID (Featured + Compact)
+   ========================================================= */
+.article-preview-section {
+    margin-top: 24px;
+}
+
+/* ---------- Featured Card ---------- */
+.article-featured-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-soft);
+    border: 1px solid rgba(74, 109, 88, 0.08);
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.article-featured-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 32px rgba(74, 109, 88, 0.12);
+}
+
+.article-featured-image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+    background: var(--primary-soft);
+}
+
+.article-featured-body {
+    padding: 20px 22px 22px;
+}
+
+.article-featured-title {
+    font-size: 1.15rem;
+    font-weight: 800;
+    line-height: 1.3;
+    color: var(--text-dark);
+    margin-bottom: 16px;
+    letter-spacing: -0.3px;
+}
+
+.article-featured-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px;
+    background: var(--primary);
+    color: var(--white);
+    font-size: 0.8rem;
+    font-weight: 700;
+    border-radius: 50px;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(74, 109, 88, 0.25);
+    transition: all 0.25s ease;
+}
+
+.article-featured-card:hover .article-featured-cta {
+    background: #3B5847;
+    transform: translateX(2px);
+}
+
+.article-featured-cta i {
+    font-size: 0.75rem;
+    transition: transform 0.25s ease;
+}
+
+.article-featured-card:hover .article-featured-cta i {
+    transform: translateX(3px);
+}
+
+/* ---------- Compact List ---------- */
+.article-compact-list {
+    display: flex;
+    flex-direction: column;
+    margin-top: 16px;
+    background: var(--white);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-soft);
+    border: 1px solid rgba(74, 109, 88, 0.08);
+    overflow: hidden;
+}
+
+.article-compact-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 16px;
+    text-decoration: none;
+    color: inherit;
+    border-bottom: 1px dashed rgba(0, 0, 0, 0.08);
+    transition: background 0.2s ease;
+}
+
+.article-compact-item:last-child {
+    border-bottom: none;
+}
+
+.article-compact-item:not(.is-disabled):hover {
+    background: var(--primary-soft);
+}
+
+.article-compact-item:not(.is-disabled):active {
+    background: var(--primary-soft);
+}
+
+.article-compact-item.is-disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+.article-compact-thumb {
+    width: 60px;
+    height: 60px;
+    border-radius: 12px;
+    object-fit: cover;
+    flex-shrink: 0;
+    background: var(--primary-soft);
+    display: block;
+}
+
+.article-compact-title {
+    flex: 1;
+    font-size: 0.85rem;
+    font-weight: 700;
+    line-height: 1.35;
+    color: var(--text-dark);
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.article-compact-arrow {
+    color: var(--primary-light);
+    font-size: 0.9rem;
+    flex-shrink: 0;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.article-compact-item:not(.is-disabled):hover .article-compact-arrow {
+    color: var(--primary);
+    transform: translateX(3px);
+}
+
+/* ---------- Tombol Lihat Semua ---------- */
+.article-preview-footer {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.btn-see-all-articles {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 22px;
+    background: var(--primary);
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    box-shadow: 0 6px 16px rgba(74, 109, 88, 0.25);
+    transition: all 0.25s ease;
+}
+
+.btn-see-all-articles:hover {
+    background: #3B5847;
+    transform: translateY(-1px);
+}
+
+.btn-see-all-articles:active {
+    transform: scale(0.98);
+}
+
+.btn-see-all-articles i {
+    font-size: 0.8rem;
+}
+
+/* =========================================================
    RESPONSIVE — MOBILE (<768px)
    ========================================================= */
 @media screen and (max-width: 767px) {
