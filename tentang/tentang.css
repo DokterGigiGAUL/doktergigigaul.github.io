@@ -105,3 +105,8 @@
     color: var(--text-muted);
 }
 
+.about-desc-large {
+    font-size: 1.0rem;}
+
+.about-desc-small {
+    font-size: 0.95rem;}
