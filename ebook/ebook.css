@@ -28,7 +28,8 @@
 }
 
 .ebook-cover {
-    height: 120px;
+    width: 100%;
+   aspect-ratio: 1/ 1;
     display: flex;
     align-items: center;
     justify-content: center;
