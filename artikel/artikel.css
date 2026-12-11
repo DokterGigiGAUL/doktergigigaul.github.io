@@ -188,7 +188,7 @@
 }
 
 .article-layout{
-
+display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; align-items: stretch; margin-bottom: 24px;
 }
 /* ---------- Compact List ---------- */
 .article-compact-list {
