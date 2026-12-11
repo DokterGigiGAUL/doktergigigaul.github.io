@@ -37,6 +37,7 @@
     line-height: 1.5;
     color: var(--primary);
    font-weight:600;
+   text-align:left;
 }
 
 .about-desc-small {
@@ -44,6 +45,7 @@
     font-size: 0.85rem;
     line-height: 1.5;
     color: var(--text-muted);
+   text-align:left;
 }
 
 .btn-about-cta {
