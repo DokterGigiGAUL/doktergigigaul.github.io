@@ -187,6 +187,9 @@
     transform: translateX(3px);
 }
 
+.article-layout{
+
+}
 /* ---------- Compact List ---------- */
 .article-compact-list {
     display: flex;
