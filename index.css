@@ -987,7 +987,7 @@ ul li {
     justify-content: center;
     font-size: 1.3rem;
     color: var(--white);
-    background: var(--primary);
+    background: darkgreen;
     border-radius: 50%;
     box-shadow: 0 4px 15px rgba(74, 109, 88, 0.4);
 }
