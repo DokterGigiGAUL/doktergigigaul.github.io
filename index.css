@@ -19,11 +19,16 @@
     --maroon: #A85D5D;
     --darkgoldenrod:#8E6C15;
 
-    /* Section Jadwal */
+    /* Section Jadwal 
+    
     --bg-warm: #FCFAF5;
     --btn-sage-light: #D2E3C8;
     --btn-sage-text: #2C3E2D;
-    --pill-bg: #F2F2F2;
+    --pill-bg: #F2F2F2;*/
+    --bg-warm: #F5F5F7;
+    --btn-sage-light: #AAAAAA;
+    --btn-sage-text: #1d1d1f;
+    --pill-bg: #f0f0f0;
 
     /* Radius & Shadow */
     --radius-lg: 24px;
