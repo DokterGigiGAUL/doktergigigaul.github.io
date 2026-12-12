@@ -18,8 +18,8 @@
 
 .about-photo-wrapper {
     width: 100%;
-    margin-bottom: 24px;
-    border-radius: 4px;
+    margin-bottom: 16px;
+   border-radius: var(--radius-lg);
     overflow: hidden;
 }
 
@@ -29,6 +29,7 @@
     height: auto;
     aspect-ratio: 1 / 1;
     object-fit: cover;
+   border-radius: var(--radius-lg);
 }
 
 .about-desc-large {
