@@ -32,11 +32,12 @@
 
     /* Radius & Shadow */
     --radius-lg: 24px;
-    --radius-md: 16px;
+    --radius-md: 18px;
     --radius-sm: 12px;
     --shadow: 0 8px 24px rgba(74, 109, 88, 0.08);
-    --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.05);
-    --box-shadow: 0 10px 20px rgba(74, 109, 88, 0.2);
+    --shadow-soft: 1px 1px 8px rgba(0, 0, 0, 0.1);
+    --box-shadow: 1px 1px 16px 0px rgba(0, 0, 0, 0.25);
+    0px 0px 16px 0px #99999925;
 
     /* Header & Paragraph Font Size */
     --title: 2.4rem;
@@ -143,7 +144,7 @@ ul li {
     margin-bottom: 24px;
     background: var(--primary);
     color: var(--white);
-    border-radius: var(--radius-lg);
+    border-radius: var(--radius-md);
     overflow: hidden;
     box-shadow: var(--box-shadow);
 }
@@ -207,7 +208,7 @@ ul li {
     justify-content: center;
     gap: 8px;
     padding: 12px 10px;
-    border-radius: 50px;
+    border-radius: var(--radius-sm);
     font-size: 0.85rem;
     font-weight: 400;
     text-decoration: none;
@@ -247,7 +248,7 @@ ul li {
     width: 8px;
     height: 8px;
     border-radius: 50%;
-    background: darkgoldenrod;
+    background: var(--accent);
 }
 
 .hero-image-area {
@@ -258,9 +259,7 @@ ul li {
     min-height: 220px;
     padding-top: 24px;
     background: var(--bg-warm);
-    border: 1px solid var(--bg-body);
     background-image: url("/assets/background-hero-doktergigimulut.png");
-    border: 1px solid var(--bg-body);
     background-size: contain;
 }
 
@@ -435,7 +434,7 @@ ul li {
     text-decoration: none;
     border: 1px solid var(--primary-soft);
     border-radius: var(--radius-md);
-    box-shadow: var(--shadow);
+    box-shadow: var(--shadow-soft);
     transition: transform 0.2s;
 }
 
@@ -532,7 +531,7 @@ ul li {
 /* Kartu Lokasi */
 .location-card {
     background: var(--white);
-    border-radius: var(--radius-lg); /* 24px */
+    border-radius: var(--radius-md);
     overflow: hidden;
     box-shadow: var(--shadow-soft);
     border: 1px solid rgba(74, 109, 88, 0.08);
@@ -797,6 +796,7 @@ ul li {
 
     .location-card {
         height: 100%;
+        border-radius: var(--radius-lg);
     }
 }
 /* =========================================================
@@ -952,7 +952,7 @@ ul li {
     backdrop-filter: blur(15px);
     -webkit-backdrop-filter: blur(15px);
     border-top: 1px solid rgba(0, 0, 0, 0.05);
-    border-radius: 50px;
+    border-radius: 50%;
     padding: 6px;
 }
 
@@ -1028,6 +1028,8 @@ ul li {
     /* Hero */
     .hero-wrapper {
         flex-direction: row;
+            border-radius: var(--radius-lg);
+
     }
 
     .hero-title {
@@ -1076,7 +1078,7 @@ ul li {
         z-index: 3;
         padding: 16px;
         background: var(--white);
-        border-radius: 16px;
+            border-radius: var(--radius-md);
         box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
     }
 
@@ -1094,6 +1096,9 @@ ul li {
         margin-bottom: 0;
     }
 
+.btn-hero{
+        border-radius: var(--radius-md);
+}
     .schedule-desc {
     font-size: 0.95rem;
     }
