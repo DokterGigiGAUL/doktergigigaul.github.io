@@ -123,7 +123,7 @@
     display: flex;
     flex-direction: column;
     background: var(--white);
-    border-radius: var(--radius-lg);
+    border-radius: var(--radius-md);
     overflow: hidden;
     box-shadow: var(--shadow-soft);
     border: 1px solid rgba(74, 109, 88, 0.08);
@@ -207,7 +207,7 @@
     text-decoration: none;
     color: inherit;
     border-bottom: 1px dashed rgba(0, 0, 0, 0.08);
-   border-radius: var(--radius-md);
+   border-radius: var(--radius-sm);
    border: 1px solid rgba(74, 109, 88, 0.08);
     transition: background 0.2s ease;
    box-shadow: var(--shadow-soft);
@@ -327,6 +327,13 @@ font-size: 0.95rem;
    .article-compact-list {
     margin-top: 0px;
 }
+.article-compact-item {
+   border-radius: var(--radius-md);
+}
+   
+   .article-featured-card {
+border-radius: var(--radius-lg);
+   }
 }
 
 /* =========================================================
