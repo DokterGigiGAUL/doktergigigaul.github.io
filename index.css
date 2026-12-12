@@ -215,12 +215,12 @@ ul li {
 }
 
 .btn-hero-primary {
-    background: var(--darkgoldenrod);
+    background: var(--accent);
     color: var(--white);
 }
 
 .btn-hero-primary:active {
-    background: var(--darkgoldenrod);
+    background: var(--accent);
     transform: scale(0.98);
 }
 
@@ -757,7 +757,7 @@ ul li {
 
 .btn-booking {
     width: 100%;
-    background: var(--primary);
+    background: var(--accent);
     color: var(--white);
     padding: 14px 18px;
     border-radius: var(--radius-sm); /* 12px */
