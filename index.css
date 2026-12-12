@@ -952,7 +952,7 @@ ul li {
     backdrop-filter: blur(15px);
     -webkit-backdrop-filter: blur(15px);
     border-top: 1px solid rgba(0, 0, 0, 0.05);
-    border-radius: 50%;
+            border-radius: var(--radius-md);
     padding: 6px;
 }
 
@@ -1129,6 +1129,8 @@ ul li {
     /* Bottom Nav */
     .bottom-nav {
         max-width: 718px;
+                    border-radius: var(--radius-lg);
+
     }
 
     .testi-text {
