@@ -4,9 +4,9 @@
    ========================================================= */
 .h-scroll {
     display: flex;
-    gap: 18px;
+    gap: 24px;
     margin: 0 -24px 0 0;
-    padding: 0 24px 12px;
+    padding: 0;
     overflow-x: auto;
     scroll-snap-type: x mandatory;
     scrollbar-width: none;
@@ -18,7 +18,7 @@
 
 .ebook-item {
     position: relative;
-    flex: 0 0 calc((100% - (24px * (2.125 - 1))) / 2.125);
+    flex: 0 0 calc((100% - (48px * (2.125 - 1))) / 2.125);
     display: flex;
     flex-direction: column;
     scroll-snap-align: start;
@@ -45,7 +45,6 @@
     display: flex;
     flex-direction: column;
     padding: 16px 0;
-   margin-right:12px;
 }
 
 .ebook-content h3 {
@@ -195,7 +194,10 @@
    RESPONSIVE — TABLET & DESKTOP (≥768px)
    ========================================================= */
 @media screen and (min-width: 768px) {
-
+.h-scroll {
+margin:0px;
+   padding:0px;
+}
 .ebook-item {
     flex: 0 0 calc((100% - (24px * (4.125 - 1))) / 4.125);
 }
