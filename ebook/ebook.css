@@ -67,7 +67,7 @@
     justify-content: center;
     gap: 6px;
     padding: 12px 24px;
-    background: var(--primary);
+    background: var(--accent);
     color: var(--white);
     font-size: 0.85rem;
     font-weight: 600;
