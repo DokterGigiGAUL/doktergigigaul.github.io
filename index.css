@@ -1,12 +1,17 @@
 /* ===== SAGE GREEN APP PALETTE ===== */
 :root {
     /* Base Colors */
-    --bg-body: #E8EEE9;
-    --app-bg: #F7F9F8;
-    --primary: #2d5d4e;
+    /*--bg-body: #E8EEE9;*/Timeless.
+    --bg-body: #f0f0f0;
+    --app-bg: #F5F5F7;
+    --primary: #1d1d1f;
+    --primary-light: #AAAAAA;
+    --primary-soft: #DDDDDD;
+    --accent: #007AFF;
+    /*    --primary: #2d5d4e;
     --primary-light: #8FAA99;
     --primary-soft: #DDEAE2;
-    --accent: #8E6C15;
+    --accent: #8E6C15;*/
     --text-dark: #1A241D;
     --text-muted: #6B7C71;
     --white: rgba(255, 255, 255, 0.85);
