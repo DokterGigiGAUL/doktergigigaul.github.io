@@ -18,6 +18,7 @@
     --black: #111111;
     --maroon: #A85D5D;
     --darkgoldenrod:#8E6C15;
+    --gray:#666666;
 
     /* Section Jadwal 
     
@@ -326,7 +327,7 @@ ul li {
 
 .floating-card-desc {
     font-size: 0.65rem;
-    color: var(--text-muted);
+    color: var(--primary);
 }
 
 /* =========================================================
@@ -470,7 +471,7 @@ ul li {
 .service-info p {
     font-size: 0.75rem;
     line-height: 1.4;
-    color: var(--text-muted);
+    color: var(--primary);
 }
 
 .service-arrow {
@@ -509,12 +510,12 @@ ul li {
 }
 
 .schedule-title h2 span {
-    color: var(--primary);
+    color: var(--gray);
 }
 
 .schedule-desc {
     font-size: 0.85rem;
-    color: var(--text-muted);
+    color: var(--primary);
     margin-bottom: 16px;
     line-height: 1.5;
 }
@@ -634,7 +635,7 @@ ul li {
 
 .meta-text {
     font-size: 0.8rem;
-    color: var(--text-muted);
+    color: var(--primary);
     line-height: 1.45;
 }
 
@@ -849,7 +850,7 @@ ul li {
 
 .testi-user span {
     font-size: 0.7rem;
-    color: var(--text-muted);
+    color: var(--primary);
 }
 
 /* Testimonial Slider */
@@ -964,7 +965,7 @@ ul li {
     width: 20%;
     font-size: 0.65rem;
     font-weight: 500;
-    color: var(--text-muted);
+    color: var(--primary);
     text-decoration: none;
     justify-content: center;
 }
