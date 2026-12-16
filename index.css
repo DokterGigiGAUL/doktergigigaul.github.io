@@ -7,7 +7,7 @@
     --primary: #1d1d1f;
     --primary-light: #AAAAAA;
     --primary-soft: #DDDDDD;
-    --accent: #007AFF;
+    --accent: #8E6C15;
     /*    --primary: #2d5d4e;
     --primary-light: #8FAA99;
     --primary-soft: #DDEAE2;
@@ -17,7 +17,7 @@
     --white: rgba(255, 255, 255, 0.85);
     --black: #111111;
     --maroon: #cc0000;
-    --darkgoldenrod:#8E6C15;
+    --darkgoldenrod:#007AFF;
     --gray:#666666;
 
     /* Section Jadwal 
@@ -194,12 +194,14 @@ ul li {
     font-size: 0.85rem;
     line-height: 1.6;
     color: var(--white);
+    padding-bottom: 
 }
 
 .hero-buttons {
     display: flex;
     gap: 12px;
-    margin-bottom: 20px;
+    margin-bottom: 18px;
+    margin-top: 24px;
 }
 
 .btn-hero {
