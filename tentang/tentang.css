@@ -164,7 +164,7 @@
             font-size: 0.9rem;
             color: var(--text-dark);
         }
-        ul li {padding: 8px 16px;}
+        ul li {padding: 8px 16px 8px 8px;}
         /* Timeline Pendidikan */
         .timeline {
             border-left: 2px solid var(--primary-soft);
