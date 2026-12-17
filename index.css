@@ -1173,7 +1173,7 @@ ul li {
 }
 
     .section-light {
-    background-color: var(--white);
+    background-color: var(--light);
         max-width:768px;
             display: block;
     }
