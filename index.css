@@ -14,12 +14,12 @@
     --accent: #8E6C15;*/
     --text-dark: #1A241D;
     --text-muted: #6B7C71;
-    --white: #f0f0f0;
+    --white: #fefefe;
     --black: #111111;
     --maroon: #cc0000;
     --darkgoldenrod:#8E6C15;
     --gray:#666666;
-    --light:#DDDDDD;
+    --light:#f9f9f9;
     --dark:#1d1d1f;
 
     /* Section Jadwal 
@@ -144,7 +144,6 @@ ul li {
     display: flex;
     flex-direction: column;
     position: relative;
-    margin-bottom: 24px;
     background: var(--primary);
     color: var(--white);
     border-radius: var(--radius-md);
@@ -263,7 +262,7 @@ ul li {
     justify-content: right;
     min-height: 220px;
     padding-top: 24px;
-    background: var(--bg-warm);
+    background: var(--warm);
     background-image: url("/assets/background-hero-doktergigimulut.png");
     background-size: contain;
 }
@@ -367,13 +366,13 @@ ul li {
 .section-light {
     background-color: var(--light);
     padding: 24px;
-    margin: 0;
+    margin: 0 0 24px 0;
 }
 
 .section-dark {
     background-color: var(--dark);
     padding: 24px;
-    margin: 0;
+    margin: 0 0 24px 0;
 }
 /* =========================================================
    HERO CARD
