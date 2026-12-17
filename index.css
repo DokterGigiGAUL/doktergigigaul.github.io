@@ -423,7 +423,7 @@ ul li {
 }
 
 .title h2 {
-    margin-bottom: 12px;
+    margin-bottom: 6px;
     font-size: var(--header);
     font-weight: 800;
     line-height: 1.1;
@@ -837,7 +837,7 @@ ul li {
 
 .testi-stars {
     margin-bottom: 10px;
-    color: darkgoldenrod;
+    color: #facc15;
     font-size: 0.8rem;
 }
 
@@ -881,7 +881,7 @@ ul li {
 .testimonial-slider-container {
     position: relative;
     width: 100%;
-    margin-bottom: 16px;
+    margin-bottom: 18px;
     overflow: hidden;
     border-radius: var(--radius-md);
 }
