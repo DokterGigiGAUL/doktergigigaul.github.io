@@ -93,6 +93,8 @@ ul li {
     align-items: center;
     padding: 0px 24px 6px;
     backdrop-filter: blur(12px);
+    max-width: 1024px;
+    margin: 0 auto;
 }
 
 .user-greeting {
@@ -358,15 +360,18 @@ ul li {
 .section-light {
     background-color: var(--light);
     padding: 24px;
-    margin: 0 0 24px 0;
+    margin: 0 auto 24px auto;
     color: var(--dark);
+    max-width:1024px;
+
 }
 
 .section-dark {
     background-color: var(--dark);
     padding: 24px;
-    margin: 0 0 24px 0;
+    margin: 0 auto 24px auto;
     color: var(--light);
+    max-width:1024px;
 }
 /* =========================================================
    HERO CARD
@@ -1049,7 +1054,7 @@ ul li {
    ========================================================= */
 @media screen and (min-width: 768px) {
     .app-container {
-        max-width: 768px;
+        max-width: 100%;
     }
 
     /* Hero */
@@ -1166,6 +1171,18 @@ ul li {
     font-style: italic;
     color: var(--text-dark);
 }
+
+    .section-light {
+    background-color: var(--white);
+        max-width:768px;
+            display: block;
+    }
+
+        .section-dark {
+    background-color: var(--dark);
+        max-width:768px;
+                display: block;
+    }
 }
 
 /* =========================================================
@@ -1175,4 +1192,5 @@ ul li {
     .location-list {
         grid-template-columns: 1fr;
     }
+
 }
