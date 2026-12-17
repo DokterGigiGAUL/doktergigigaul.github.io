@@ -1120,7 +1120,7 @@ ul li {
     }
 
 .btn-hero{
-        border-radius: var(--radius-md);
+        border-radius: var(--radius-mdsm);
 }
     .schedule-desc {
     font-size: 0.95rem;
@@ -1143,7 +1143,6 @@ ul li {
         grid-template-columns: repeat(2, 1fr);
         gap: 24px;
         align-items: stretch;
-        margin-bottom: 24px;
         direction: rtl;
 
     }
@@ -1157,7 +1156,7 @@ ul li {
 
     .testi-text {
     margin-bottom: 12px;
-    font-size: 1.2rem;
+    font-size: 0.95rem;
     line-height: 1.5;
     font-style: italic;
     color: var(--text-dark);
@@ -1174,6 +1173,22 @@ ul li {
         max-width:768px;
                 display: block;
     }
+
+    .title h2 {
+        line-height:1.15;
+    font-size: var(title);
+    }
+
+    .floating-card-name{
+    font-size: 1.1rem;
+    }
+
+    .testimonial-slide {
+    min-width: 50%;
+    box-sizing: border-box;
+    padding-right: 24px;
+    }
+    
 }
 
 /* =========================================================
