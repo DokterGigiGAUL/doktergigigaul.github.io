@@ -474,7 +474,7 @@ ul li {
 
 .service-card.featured {
     background: var(--primary-soft);
-    border: 1px solid var(--primary-light);
+    border: 1px solid #cccccc;
 }
 
 .service-icon {
