@@ -556,7 +556,7 @@ ul li {
 .location-list {
     display: grid;
     grid-template-columns: 1fr;
-    gap: 20px;
+    gap: 24px;
     align-items: stretch; /* Memaksa semua item grid setinggi baris tertinggi */
     grid-auto-rows: 1fr;   /* Menyamakan tinggi tiap baris grid */
 }
@@ -1139,7 +1139,6 @@ ul li {
         grid-template-columns: repeat(2, 1fr);
         gap: 16px;
         align-items: stretch;
-        margin-bottom: 24px;
     }
 
     .location-body h3 {
