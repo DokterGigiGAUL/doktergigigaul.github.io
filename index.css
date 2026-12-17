@@ -354,11 +354,6 @@ ul li {
     text-decoration: none;
 }
 
-.section-header-label {
-    padding-top: 24px;
-    padding-bottom: 24px;
-}
-
 .section-light {
     background-color: var(--light);
     padding: 24px;
