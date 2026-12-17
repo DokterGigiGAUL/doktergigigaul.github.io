@@ -14,11 +14,13 @@
     --accent: #8E6C15;*/
     --text-dark: #1A241D;
     --text-muted: #6B7C71;
-    --white: #DDDDDD;
-    --black: #1d1d1f;
+    --white: #f0f0f0;
+    --black: #111111;
     --maroon: #cc0000;
     --darkgoldenrod:#8E6C15;
     --gray:#666666;
+    --light:#DDDDDD;
+    --dark:#1d1d1f;
 
     /* Section Jadwal 
     
@@ -363,19 +365,15 @@ ul li {
 }
 
 .section-light {
-    background-color: var(--white);
-    padding: 24px 24px;
+    background-color: var(--light);
+    padding: 24px;
     margin: 0;
-    border-top: 1px solid rgba(0,0,0,0.03);
-    border-bottom: 1px solid rgba(0,0,0,0.03);
 }
 
 .section-dark {
-    background-color: var(--black);
-    padding: 24px 24px;
+    background-color: var(--dark);
+    padding: 24px;
     margin: 0;
-    border-top: 1px solid rgba(0,0,0,0.03);
-    border-bottom: 1px solid rgba(0,0,0,0.03);
 }
 /* =========================================================
    HERO CARD
