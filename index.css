@@ -676,7 +676,7 @@ ul li {
 }
 
 .link-maps:hover {
-    color: var(--text-dark);
+    color: var(--text-darkaccent);
 }
 
 /* Baris Link Website & WA Ringkas */
@@ -703,13 +703,13 @@ ul li {
 }
 
 .meta-link i {
-    color: var(--primary);
+    color: var(--accent);
     font-size: 0.75rem;
 }
 
 .meta-link:hover {
     background: var(--primary-soft);
-    color: var(--primary);
+    color: var(--gray);
 }
 
 /* Kotak Jadwal Terpadu */
@@ -797,7 +797,7 @@ ul li {
 }
 
 .btn-booking:hover {
-    background: #3B5847;
+    background: #0e7490;
     transform: translateY(-1px);
 }
 
@@ -828,11 +828,10 @@ ul li {
    TESTIMONI
    ========================================================= */
 .testi-card {
-    padding: 20px;
+    padding: 24px;
     background: var(--white);
     border-left: 0 solid var(--primary);
     border-radius: var(--radius-md);
-    box-shadow: var(--shadow);
 }
 
 .testi-stars {
@@ -881,7 +880,7 @@ ul li {
 .testimonial-slider-container {
     position: relative;
     width: 100%;
-    margin-bottom: 18px;
+    margin-top: 18px;
     overflow: hidden;
     border-radius: var(--radius-md);
 }
