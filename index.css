@@ -5,22 +5,23 @@
     --bg-body: #f0f0f0;
     --app-bg: #F5F5F7;
     --primary: #1d1d1f;
-    --primary-light: #AAAAAA;
+    --gray-light: #AAAAAA;
     --primary-soft: #DDDDDD;
-    --accent: #007AFF;
-    /*    --primary: #2d5d4e;
+    --accent: #00A6F4;
+    /*--accent: #007AFF;
+        --primary: #2d5d4e;
     --primary-light: #8FAA99;
     --primary-soft: #DDEAE2;
     --accent: #8E6C15;*/
     --text-dark: #1A241D;
     --text-muted: #6B7C71;
-    --white: #fefefe;
+    --white: #fafafa;
     --black: #111111;
     --maroon: #cc0000;
     --darkgoldenrod:#8E6C15;
     --gray:#666666;
-    --light:#f0f0f0;
-    --dark:#1d1d1f;
+    --light:#F5F5F5;
+    --dark:#171717;
 
     /* Section Jadwal 
     
@@ -181,7 +182,7 @@ ul li {
 }
 
 .hero-title {
-    margin-bottom: 24px;
+    margin-bottom: 12px;
     font-size: var(--header);
     font-weight: 800;
     line-height: 1.2;
@@ -321,7 +322,7 @@ ul li {
 
 .verified-icon {
     font-size: 1rem;
-    color: var(--primary);
+    color: var(--accent);
 }
 
 .floating-card-desc {
@@ -358,12 +359,14 @@ ul li {
     background-color: var(--light);
     padding: 24px;
     margin: 0 0 24px 0;
+    color: var(--dark);
 }
 
 .section-dark {
     background-color: var(--dark);
     padding: 24px;
     margin: 0 0 24px 0;
+    color:var (--white);
 }
 /* =========================================================
    HERO CARD
@@ -422,7 +425,7 @@ ul li {
 }
 
 .title h2 {
-    margin-bottom: 24px;
+    margin-bottom: 12px;
     font-size: var(--header);
     font-weight: 800;
     line-height: 1.2;
@@ -486,7 +489,7 @@ ul li {
 
 .service-info h3 {
     margin-bottom: 4px;
-    font-size: 0.95rem;
+    font-size: 1.05rem;
 }
 
 .service-info p {
@@ -530,14 +533,17 @@ ul li {
     color: var(--text-dark);
 }
 
-.title h2 span {
+.section-light .title h2 span {
     color: var(--gray);
 }
 
-.schedule-desc {
+.section-dark .title h2 span {
+    color: var(--gray-light);
+}
+
+.desc {
     font-size: 0.85rem;
-    color: var(--primary);
-    margin-bottom: 16px;
+    margin-bottom: 24px;
     line-height: 1.5;
 }
 
@@ -629,7 +635,6 @@ ul li {
     font-size: var(--line-height);
     font-weight: 800;
     margin-bottom: 14px;
-    color: var(--text-dark);
     letter-spacing: -0.3px;
 }
 
@@ -1051,7 +1056,6 @@ ul li {
     .hero-wrapper {
         flex-direction: row;
             border-radius: var(--radius-lg);
-
     }
 
     .hero-title {
