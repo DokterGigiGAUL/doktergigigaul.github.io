@@ -153,7 +153,7 @@ ul li {
 }
 
 .hero-text-area {
-    flex: 1.2;
+    flex: 1.6;
     position: relative;
     z-index: 2;
     padding: 24px;
@@ -1143,7 +1143,7 @@ ul li {
     }
 
     .location-body h3 {
-    font-size: var(--subheader);
+    font-size: var(--line-height);
 }
     
     /* Tentang */
