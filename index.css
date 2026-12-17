@@ -366,7 +366,7 @@ ul li {
     background-color: var(--dark);
     padding: 24px;
     margin: 0 0 24px 0;
-    color:var (--white);
+    color: var(--light);
 }
 /* =========================================================
    HERO CARD
