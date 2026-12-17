@@ -1,4 +1,4 @@
-    // Fungsi untuk membuka popup
+// Fungsi untuk membuka popup
     function openModal(title, desc) {
         document.getElementById('modalTitle').innerText = title;
         document.getElementById('modalDesc').innerText = desc;
@@ -14,75 +14,6 @@
     document.getElementById('ebookModal').addEventListener('click', function(e) {
         if (e.target === this) {
             closeModal();
-        }
-    });
-
-
-    document.addEventListener("DOMContentLoaded", function() {
-        const track = document.getElementById('testimonialTrack');
-        const sliderContainer = document.getElementById('testimonialSlider');
-        
-        if (track && sliderContainer) {
-            const slides = track.querySelectorAll('.testimonial-slide');
-            const dotsContainer = document.getElementById('testimonialDots');
-            let currentSlide = 0;
-            const slideInterval = 4000; // 4 detik
-            let slideTimer;
-
-            // 1. Buat Titik Navigasi
-            slides.forEach((_, index) => {
-                const dot = document.createElement('div');
-                dot.classList.add('testimonial-dot');
-                if (index === 0) dot.classList.add('active');
-                
-                dot.addEventListener('click', () => {
-                    goToSlide(index);
-                    resetTimer(); 
-                });
-                
-                dotsContainer.appendChild(dot);
-            });
-
-            const dots = dotsContainer.querySelectorAll('.testimonial-dot');
-
-            // 2. Fungsi Menggeser (Slide Left)
-            function goToSlide(index) {
-                // Hitung posisi X (index * -100%)
-                const translateX = -(index * 100);
-                
-                // Terapkan transform ke track
-                track.style.transform = `translateX(${translateX}%)`;
-
-                // Update status dot aktif
-                dots.forEach(dot => dot.classList.remove('active'));
-                dots[index].classList.add('active');
-                
-                currentSlide = index;
-            }
-
-            // 3. Fungsi Slide Berikutnya
-            function nextSlide() {
-                // Jika sudah di slide terakhir, kembali ke awal (0)
-                let nextIndex = (currentSlide + 1) % slides.length;
-                goToSlide(nextIndex);
-            }
-
-            // 4. Auto-play
-            function startTimer() {
-                slideTimer = setInterval(nextSlide, slideInterval);
-            }
-
-            // 5. Reset Timer (saat dot diklik manual)
-            function resetTimer() {
-                clearInterval(slideTimer);
-                startTimer();
-            }
-
-            startTimer();
-
-            // Hentikan sejenak saat di-hover (opsional)
-            sliderContainer.addEventListener('mouseenter', () => clearInterval(slideTimer));
-            sliderContainer.addEventListener('mouseleave', startTimer);
         }
     });
 
@@ -117,3 +48,87 @@
   const year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
 })();
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const track = document.getElementById('testimonialTrack');
+    const sliderContainer = document.getElementById('testimonialSlider');
+
+    if (!track || !sliderContainer) return;
+
+    const slides = track.querySelectorAll('.testimonial-slide');
+    const dotsContainer = document.getElementById('testimonialDots');
+    let currentSlide = 0;
+    const slideInterval = 4000;
+    let slideTimer;
+
+    // Hitung berapa slide yang terlihat sekaligus (1 atau 2)
+    function getVisibleCount() {
+        const slideWidth = slides[0].offsetWidth;
+        const containerWidth = sliderContainer.offsetWidth;
+        return Math.max(1, Math.round(containerWidth / slideWidth));
+    }
+
+    // Slide maksimum yang bisa dicapai (agar tidak ada ruang kosong di akhir)
+    function getMaxIndex() {
+        return Math.max(0, slides.length - getVisibleCount());
+    }
+
+    // Buat dots
+    slides.forEach((_, index) => {
+        const dot = document.createElement('div');
+        dot.classList.add('testimonial-dot');
+        if (index === 0) dot.classList.add('active');
+        dot.addEventListener('click', () => {
+            goToSlide(index);
+            resetTimer();
+        });
+        dotsContainer.appendChild(dot);
+    });
+
+    const dots = dotsContainer.querySelectorAll('.testimonial-dot');
+
+    function goToSlide(index) {
+        // Batasi index agar tidak melebihi slide terakhir yang valid
+        const maxIndex = getMaxIndex();
+        if (index > maxIndex) index = maxIndex;
+
+        // ✅ KUNCI: geser sebesar posisi aktual slide (px), bukan %
+        const offset = slides[index].offsetLeft;
+        track.style.transform = `translateX(-${offset}px)`;
+
+        dots.forEach(d => d.classList.remove('active'));
+        dots[index]?.classList.add('active');
+        currentSlide = index;
+    }
+
+    function nextSlide() {
+        const maxIndex = getMaxIndex();
+        // Loop kembali ke awal jika sudah di ujung
+        const nextIndex = currentSlide >= maxIndex ? 0 : currentSlide + 1;
+        goToSlide(nextIndex);
+    }
+
+    function startTimer() {
+        slideTimer = setInterval(nextSlide, slideInterval);
+    }
+
+    function resetTimer() {
+        clearInterval(slideTimer);
+        startTimer();
+    }
+
+    startTimer();
+
+    sliderContainer.addEventListener('mouseenter', () => clearInterval(slideTimer));
+    sliderContainer.addEventListener('mouseleave', startTimer);
+
+    // ✅ Recalculate saat resize (misal dari mobile ke tablet)
+    let resizeTimer;
+    window.addEventListener('resize', () => {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(() => {
+            goToSlide(Math.min(currentSlide, getMaxIndex()));
+        }, 150);
+    });
+});
