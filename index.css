@@ -19,7 +19,7 @@
     --maroon: #cc0000;
     --darkgoldenrod:#8E6C15;
     --gray:#666666;
-    --light:#f9f9f9;
+    --light:#f0f0f0;
     --dark:#1d1d1f;
 
     /* Section Jadwal 
@@ -75,8 +75,7 @@ ul li {
     max-width: 480px;
     min-height: 100vh;
     position: relative;
-    background-color: var(--app-bg);
-    box-shadow: 0 0 40px rgba(0, 0, 0, 0.1);
+    background-color: var(--white);
     overflow-x: hidden;
     padding-bottom: 90px;
 }
@@ -92,7 +91,6 @@ ul li {
     justify-content: space-between;
     align-items: center;
     padding: 0px 24px 6px;
-    background: var(--app-bg);
     backdrop-filter: blur(12px);
 }
 
@@ -183,7 +181,7 @@ ul li {
 }
 
 .hero-title {
-    margin-bottom: 0px;
+    margin-bottom: 24px;
     font-size: var(--header);
     font-weight: 800;
     line-height: 1.2;
@@ -191,18 +189,16 @@ ul li {
 }
 
 .hero-desc {
-    margin-top: 24px;
+    margin-bottom: 24px;
     font-size: 0.85rem;
     line-height: 1.6;
     color: var(--white);
-    padding-bottom: 
 }
 
 .hero-buttons {
     display: flex;
     gap: 12px;
-    margin-bottom: 18px;
-    margin-top: 24px;
+    margin-bottom: 12px;
 }
 
 .btn-hero {
@@ -262,7 +258,7 @@ ul li {
     justify-content: right;
     min-height: 220px;
     padding-top: 24px;
-    background: var(--warm);
+    background: var(--white);
     background-image: url("/assets/background-hero-doktergigimulut.png");
     background-size: contain;
 }
@@ -430,6 +426,14 @@ ul li {
     border-radius: 50px;
 }
 
+.title h2 {
+    margin-bottom: 24px;
+    font-size: var(--header);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.5px;
+}
+
 /* =========================================================
    LAYANAN (VERTICAL LIST)
    ========================================================= */
@@ -531,7 +535,7 @@ ul li {
     color: var(--text-dark);
 }
 
-.schedule-title h2 span {
+.title h2 span {
     color: var(--gray);
 }
 
