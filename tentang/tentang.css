@@ -49,7 +49,7 @@
 
 .about-desc-large {
     margin-bottom: 24px;
-    font-size: 0.9rem;
+    font-size: 0.95rem;
     line-height: 1.5;
     color: var(--primary);
    font-weight:600;
@@ -120,9 +120,6 @@
     text-transform: uppercase;
     color: var(--gray);
 }
-
-.about-desc-large {
-    font-size: 1.0rem;}
 
 .about-desc-small {
     font-size: 0.95rem;}
