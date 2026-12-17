@@ -1,20 +1,15 @@
 /* ===== SAGE GREEN APP PALETTE ===== */
 :root {
     /* Base Colors */
-    /*--bg-body: #E8EEE9;*/
     --bg-body: #f0f0f0;
     --app-bg: #F5F5F7;
     --primary: #1d1d1f;
     --gray-light: #AAAAAA;
     --primary-soft: #DDDDDD;
-    --accent: #00A6F4;
-    /*--accent: #007AFF;
-        --primary: #2d5d4e;
-    --primary-light: #8FAA99;
-    --primary-soft: #DDEAE2;
-    --accent: #8E6C15;*/
+    --accent: #0284c7;
     --text-dark: #1A241D;
     --text-muted: #6B7C71;
+    
     --white: #fafafa;
     --black: #111111;
     --maroon: #cc0000;
@@ -22,8 +17,6 @@
     --gray:#666666;
     --light:#f0f0f0;
     --dark:#171717;
-
-    /* Section Jadwal 
     
     --bg-warm: #FCFAF5;
     --btn-sage-light: #D2E3C8;
@@ -1193,3 +1186,12 @@ ul li {
     }
 
 }
+
+    /* Base Colors
+    --bg-body: #E8EEE9;
+    --accent: #007AFF; */
+    /* Section Jadwal
+    --primary: #2d5d4e;
+    --primary-light: #8FAA99;
+    --primary-soft: #DDEAE2;
+    --accent: #0284c7;*/
