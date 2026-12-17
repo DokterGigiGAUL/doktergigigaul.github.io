@@ -876,7 +876,7 @@ ul li {
     color: var(--primary);
 }
 
-/* Testimonial Slider */
+/* Testimonial Slider
 .testimonial-slider-container {
     position: relative;
     width: 100%;
@@ -918,6 +918,71 @@ ul li {
     background: var(--primary);
     border-radius: 10px;
     opacity: 1;
+}*/
+/* ===== SLIDER TESTIMONI ===== */
+.testimonial-slider-container {
+    overflow: hidden;
+    width: 100%;
+    position: relative;
+}
+
+.testimonial-track {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    will-change: transform;
+    gap: 0;
+    padding: 0;
+    margin: 0;
+}
+
+/* Mobile first: 1 slide penuh */
+.testimonial-slide {
+    flex: 0 0 100%;
+    min-width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 0 8px; /* padding di slide, bukan track */
+}
+
+.testi-card {
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    background: var(--card-bg, #1a1a1a);
+    border-radius: 16px;
+    padding: 24px;
+}
+
+/* Tablet ke atas: 2 slide berdampingan */
+@media (min-width: 768px) {
+    .testimonial-slide {
+        flex: 0 0 50%;
+        min-width: 50%;
+        max-width: 50%;
+    }
+}
+
+/* Dots */
+.testimonial-dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.testimonial-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.3);
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.testimonial-dot.active {
+    background: var(--accent, #fff);
+    width: 24px;
+    border-radius: 4px;
 }
 
 /* =========================================================
@@ -1182,14 +1247,14 @@ ul li {
     .floating-card-name{
     font-size: 1.1rem;
     }
-
+/*
     .testimonial-slide {
     min-width: 50%;
     box-sizing: border-box;
     padding-right: 24px;
     }
     
-}
+}*/
 
 /* =========================================================
    RESPONSIVE — MOBILE (<768px)
