@@ -1214,6 +1214,33 @@ padding: 12px 24px;
         flex-direction: row;
         border-radius: var(--radius-lg);
     }
+    .hero-image-area {
+        flex: 1;
+        background-size:cover;
+        max-height:100%;
+    }
+    .hero-image {
+    max-width: 80%;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+    max-height: 100%;
+    position: fixed;
+    right: -75px;
+}
+    .floating-card{
+    position: absolute;
+    top: auto !important;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    z-index: 3;
+    padding: 16px;
+    background: var(--white);
+    border-radius: var(--radius-md);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+
+    }
     /* Layanan */
     .service-list, .location-list, .article-layout {
         display: grid;
