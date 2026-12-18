@@ -1204,6 +1204,34 @@ padding: 12px 24px;
 
     .btn-booking {font-size: 0.95rem;}
 }
+
+/* =========================================================
+   RESPONSIVE — TABLET & DESKTOP (≥768px)
+   ========================================================= */
+@media screen and (min-width: 720px) {
+    /* Layanan */
+    .service-list, .location-list, .article-layout {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+
+    .about-wrapper {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+        align-items: stretch;
+        direction: rtl;
+    }
+    
+    .article-layout{margin-bottom:24px;}
+    
+        .ebook-item
+ {
+        flex: 0 0 calc((100% - (24px * (3.25 - 1))) / 3.25);
+    }
+}
+
 /* =========================================================
    RESPONSIVE — MOBILE (<768px)
    ========================================================= */
