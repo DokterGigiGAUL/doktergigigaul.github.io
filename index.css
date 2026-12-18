@@ -295,7 +295,7 @@ ul li {line-height: 1.4rem;}
     margin-bottom: 4px;
     font-size: 0.9rem;
     font-weight: 800;
-    color: var(--text-dark);
+    color: var(--dark);
 }
 
 .verified-icon {
@@ -757,7 +757,8 @@ ul li {line-height: 1.4rem;}
 
 /* Tombol Booking */
 .location-button {
-    padding: 0 22px 22px;
+    border-radius: var(--radius-md);
+    margin:24px;
 }
 
 .btn-telemedicine {
@@ -1210,7 +1211,7 @@ padding: 12px 24px;
    ========================================================= */
 @media screen and (min-width: 720px) {
     /* Layanan */
-    .service-list, .location-list, .article-layout {
+    .service-list, .location-list, .article-layout, .hero-wrapper {
         display: grid;
         grid-template-columns: repeat(2, 1fr);
         gap: 16px;
