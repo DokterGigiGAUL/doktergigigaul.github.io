@@ -657,7 +657,7 @@ ul li {line-height: 1.4rem;}
 }
 
 .link-maps:hover {
-    color: var(--text-darkaccent);
+    color: var(--gray);
 }
 
 /* Baris Link Website & WA Ringkas */
