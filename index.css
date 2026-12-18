@@ -1193,17 +1193,9 @@ padding: 12px 24px;
         line-height:1.15;
     font-size: var(--title);
     }
+    .floating-card-name, .desc, .hero-desc {font-size: 1.05rem;}
+    .btn-telemedicine, .btn-booking, .service-info p, .nav-item, .floating-card-pre {font-size: 0.95rem;}
 
-    .floating-card-name{
-    font-size: 1.1rem;
-    }
-
-    .desc {
-    font-size: 0.95rem;
-    }
-    .btn-telemedicine {font-size: 0.95rem;}
-
-    .btn-booking {font-size: 0.95rem;}
 }
 
 /* =========================================================
@@ -1266,16 +1258,15 @@ padding: 12px 24px;
         min-width: 50%;
         max-width: 50%;
     }
-
-    .nav-item{
-font-size:0.95rem;
-    }
+        .btn-telemedicine, .btn-booking, .service-info p, .nav-item {font-size: 0.85rem;}
 
     .bottom-nav {position:fixed; bottom:30px;padding:12px;}
     .nav-item-main {
     width:80px; height:80px;
     }
     .fa-brands .fa-whatsapp i {font-size:1.8rem;}
+        .floating-card-name, .desc, .hero-desc  {font-size: 0.95rem;}
+.floating-card-pre {font-size: 0.8rem;}
 }
 
 /* =========================================================
