@@ -176,7 +176,7 @@ ul li {line-height: 1.4rem;}
 
 .hero-buttons {
     display: flex;
-    gap: 12px;
+    gap: 24px;
     margin-bottom: 12px;
 }
 
@@ -1132,7 +1132,7 @@ padding: 12px 24px;
     }
 
 .btn-hero{
-        border-radius: var(--radius-sm);
+        border-radius: var(--radius-sm); 
 }
     .schedule-desc {
     font-size: 0.95rem;
@@ -1187,7 +1187,7 @@ padding: 12px 24px;
         line-height:1.15;
     font-size: var(--title);
     }
-    .floating-card-name, .desc, .hero-desc {font-size: 1.05rem;}
+    .floating-card-name, .desc, .hero-desc, .btn-hero {font-size: 1.05rem;}
     .btn-telemedicine, .btn-booking, .service-info p, .nav-item {font-size: 0.95rem;}
 .floating-card-pre {font-size: 0.85rem;}
     .service-info h3 {font-size: 1.15rem;}
@@ -1259,7 +1259,7 @@ padding: 12px 24px;
     width:96px; height:96px;
     }
     .fa-brands .fa-whatsapp i {font-size:1.8rem;}
-        .floating-card-name, .desc, .hero-desc  {font-size: 0.95rem;}
+        .floating-card-name, .desc, .hero-desc, .btn-hero {font-size: 0.95rem;}
 .floating-card-pre {font-size: 0.8rem;}
     .service-info h3 {font-size: 1.1rem;}
 }
