@@ -24,7 +24,8 @@
 
 .case-gallery {
     display: flex;
-    gap: 12px;
+    gap: 24px;
+    margin-right: -24px;
     margin-bottom: 24px;
     padding-bottom: 12px;
     overflow-x: auto;
@@ -74,20 +75,24 @@
 }
 
 .location-button{
-   background: var(--green); color: var(--white);
+   background: var(--green); 
+   color: var(--white);     
+   border-radius: var(--radius-sm);
+    margin: 24px;
+    padding: 12px 24px;
 }
 /* =========================================================
    RESPONSIVE — TABLET & DESKTOP (≥768px)
    ========================================================= */
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 720px) {
 .cta-box {
-    border-radius: var(--radius-md);
+    border-radius: 0;
 }
 }
 
 /* =========================================================
    RESPONSIVE — MOBILE (<768px)
    ========================================================= */
-@media screen and (max-width: 767px) {
+@media screen and (min-width: 767px) {
 
 }
