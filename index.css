@@ -777,18 +777,37 @@ ul li {
     padding: 0 22px 22px;
 }
 
+.btn-telemedicine {
+padding: 12px 24px;
+    font-size: 0.85rem;
+    background: var(--white);
+    color: var(--dark);
+    width: fit-content;
+    justify-self: center;
+    margin: 0 auto;
+    border-radius: var(--radius-sm);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 6px 16px rgba(74, 109, 88, 0.25);
+    transition: all 0.25s ease;
+}
+
 .btn-booking {
     width: 100%;
     background: var(--accent);
     color: var(--white);
-    padding: 14px 18px;
+    padding: 18px 24px;
     border-radius: var(--radius-sm); /* 12px */
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 10px;
     font-weight: 700;
-    font-size: 0.9rem;
+    font-size: 0.95rem;
     text-decoration: none;
     box-shadow: 0 6px 16px rgba(74, 109, 88, 0.25);
     transition: all 0.25s ease;
@@ -1199,7 +1218,10 @@ ul li {
     .desc {
     font-size: 0.95rem;
     }
+    .btn-telemedicine {font-size: 0.95rem;}
 
+    .btn-booking {font-size: 0.95rem;}
+}
 /* =========================================================
    RESPONSIVE — MOBILE (<768px)
    ========================================================= */
