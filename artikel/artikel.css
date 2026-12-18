@@ -84,14 +84,14 @@
 }
 
 .warning-card strong {
-    font-size: 0.85rem;
-    color: var(--maroon);
+    font-size: 0.95rem;
+    color: var(--accent);
     margin-bottom: 4px;
 }
 
 .warning-card p {
     font-size: 0.8rem;
-    color: var(--text-muted);
+    color: var(--gray);
     line-height: 1.5;
     margin: 0;
 }
