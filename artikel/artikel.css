@@ -163,7 +163,7 @@
     align-items: center;
     gap: 8px;
     padding: 12px 18px;
-    background: var(--accent);
+    background: var(--dark);
     color: var(--white);
     font-size: 0.9rem;
     font-weight: 700;
@@ -174,7 +174,7 @@
 }
 
 .article-featured-card:hover .article-featured-cta {
-    background: background: #0e7490;
+    background: #0e7490;
     transform: translateX(2px);
 }
 
@@ -279,7 +279,7 @@
     align-items: center;
     gap: 8px;
     padding: 16px 24px;
-    background: var(--primary);
+    background: var(--accent);
     color: var(--white);
     text-decoration: none;
     border-radius: var(--radius-sm);
@@ -290,7 +290,7 @@
 }
 
 .btn-see-all-articles:hover {
-    background: #3B5847;
+    background: #0e7490;
     transform: translateY(-1px);
 }
 
