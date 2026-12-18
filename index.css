@@ -1,32 +1,19 @@
-/* ===== SAGE GREEN APP PALETTE ===== */
+/* ===== APP PALETTE ===== */
 :root {
-    /* Base Colors */
-    --bg-body: #f0f0f0;
-    --app-bg: #F5F5F7;
+    /* Base Colors 
+    
     --primary: #1d1d1f;
-    --gray-light: #AAAAAA;
     --primary-soft: #DDDDDD;
     --accent: #0284c7;
-    --text-dark: #1A241D;
-    --text-muted: #6B7C71;
-    
+
     --white: #fafafa;
     --black: #111111;
-    --maroon: #cc0000;
-    --darkgoldenrod:#8E6C15;
+    --green: #166534;
     --gray:#666666;
+    --gray-light: #e5e5e5;
     --light:#f0f0f0;
     --dark:#171717;
-    
-    --bg-warm: #FCFAF5;
-    --btn-sage-light: #D2E3C8;
-    --btn-sage-text: #2C3E2D;
-    --pill-bg: #F2F2F2;*/
-    --bg-warm: #F5F5F7;
-    --btn-sage-light: #AAAAAA;
-    --btn-sage-text: #1d1d1f;
-    --pill-bg: #f0f0f0;
-
+   
     /* Radius & Shadow */
     --radius-lg: 24px;
     --radius-md: 18px;
@@ -34,14 +21,12 @@
     --shadow: 0 8px 24px rgba(74, 109, 88, 0.08);
     --shadow-soft: 1px 1px 8px rgba(0, 0, 0, 0.1);
     --box-shadow: 1px 1px 16px 0px rgba(0, 0, 0, 0.25);
-    0px 0px 16px 0px #99999925;
 
     /* Header & Paragraph Font Size */
     --title: 2.4rem;
-    --header: 2rem;
-    --subheader:1.8rem;
     --subtitle: 2.2rem;
-    
+    --header: 2rem;
+    --subheader:1.8rem;   
     --paragraf: 0.9rem;
     --line-height: 1.5rem;
     --sub-line: 1.3rem;
@@ -51,16 +36,16 @@
 * {margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent;}
 
 body {
-    font-family: 'Inter', sans-serif;
-    background-color: var(--bg-body);
-    color: var(--text-dark);
+    font-family: 'Inter', sans-serif; 
+    background-color: var(--light);
+    color: var(--dark);
     display: flex;
     justify-content: center;
     min-height: 100vh;
 }
-ul li {
-    line-height: 1.4rem;
-}
+
+ul li {line-height: 1.4rem;}
+
 /* =========================================================
    APP CONTAINER
    ========================================================= */
@@ -95,11 +80,9 @@ ul li {
     flex-direction: column;
 }
 
-/*.user-greeting span {
-    font-size: 0.8rem;
-    color: var(--text-muted);
+.user-greeting span {
+    color: var(--gray);
 }
-*/
 
 .user-greeting i {
     font-size: 0.9rem;
@@ -430,14 +413,14 @@ ul li {
 
 /* =========================================================
    LAYANAN (VERTICAL LIST)
-   ========================================================= */
+   ========================================================= 
 .schedule-section {
     background-color: var(--bg-body);
     padding: 24px 24px;
     margin: 0;
     border-top: 1px solid rgba(0,0,0,0.03);
     border-bottom: 1px solid rgba(0,0,0,0.03);
-}
+}*/
 
 .service-list {
     display: flex;
@@ -502,14 +485,14 @@ ul li {
 
 /* ========================================= */
 /* --- SECTION JADWAL (ESTETIK & MINIMALIS) --- */
-/* ========================================= */
+/* ========================================= 
 .schedule-section {
     background-color: var(--bg-body);
     padding: 24px 24px;
     margin: 0;
     border-top: 1px solid rgba(0,0,0,0.03);
     border-bottom: 1px solid rgba(0,0,0,0.03);
-}
+}*/
 
 .header-label {
     font-size: 0.75rem;
@@ -605,10 +588,10 @@ ul li {
     top: 14px;
     left: 14px;
     z-index: 2;
-    background: rgba(255, 255, 255, 0.88);
+    background: rgba(255, 255, 255, 0.88)var(--accent);
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
-    color: var(--primary);
+    color: var(--white);
     font-size: 0.7rem;
     font-weight: 700;
     padding: 6px 12px;
@@ -691,9 +674,9 @@ ul li {
     gap: 4px;
     font-size: 0.78rem;
     font-weight: 600;
-    color: var(--text-dark);
+    color: var(--dark);
     text-decoration: none;
-    background: var(--app-bg);
+    background: var(--light);
     padding: 6px 10px;
     border-radius: 8px;
     border: 1px solid rgba(0, 0, 0, 0.04);
@@ -712,7 +695,7 @@ ul li {
 
 /* Kotak Jadwal Terpadu */
 .schedule-box {
-    background: var(--app-bg);
+    background: var(--light);
     border: 1px solid rgba(74, 109, 88, 0.12);
     border-radius: var(--radius-md); /* 16px */
     padding: 12px;
@@ -763,8 +746,8 @@ ul li {
 }
 
 .time-chip {
-    background: var(--accent);
-    color: var(--white);
+    background: var(--primary-soft);
+    color: var(--dark);
     font-size: 0.72rem;
     font-weight: 700;
     padding: 4px 10px;
@@ -1044,7 +1027,7 @@ padding: 12px 24px;
     justify-content: center;
     font-size: 1.3rem;
     color: var(--white);
-    background: darkgreen;
+    background: var(--green);
     border-radius: 50%;
     box-shadow: 0 4px 15px rgba(74, 109, 88, 0.4);
 }
@@ -1101,8 +1084,7 @@ padding: 12px 24px;
         justify-content: right;
         min-height: 220px;
         padding-top: 24px;
-        background: var(--bg-warm);
-        border: 1px solid var(--bg-body);
+        background: var(--white);
     }
 
     .hero-image {
@@ -1153,7 +1135,7 @@ padding: 12px 24px;
     }
 
 .btn-hero{
-        border-radius: var(--radius-mdsm);
+        border-radius: var(--radius-sm);
 }
     .schedule-desc {
     font-size: 0.95rem;
@@ -1300,3 +1282,18 @@ padding: 12px 24px;
     }
     
 }*/
+
+/*--bg-body: #f0f0f0;
+    --app-bg: #F5F5F7;
+    --text-dark: #1A241D;
+    --text-muted: #6B7C71;
+    */
+     /*
+    --bg-warm: #FCFAF5;
+    --btn-sage-light: #D2E3C8;
+    --btn-sage-text: #2C3E2D;
+    --pill-bg: #F2F2F2;
+    --bg-warm: #F5F5F7;
+    --btn-sage-light: #AAAAAA;
+    --btn-sage-text: #1d1d1f;
+    --pill-bg: #f0f0f0;*/
