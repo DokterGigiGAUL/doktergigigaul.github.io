@@ -91,7 +91,7 @@ ul li {line-height: 1.4rem;}
 }
 
 .user-greeting strong {
-    font-size: 1.2rem;
+    font-size: var(--line-height);
     font-weight: 800;
     color: var(--primary);
 }
