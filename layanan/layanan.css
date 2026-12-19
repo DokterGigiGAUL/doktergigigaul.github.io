@@ -3,7 +3,7 @@
    ========================================================= */
 .page-text {
     margin-bottom: 16px;
-    font-size: 1rem;
+    font-size: 0.95rem;
     line-height: 1.5;
     color: var(--text-dark);
 }
@@ -20,6 +20,7 @@
     margin-bottom: 10px;
     padding-left: 4px;
       line-height:1.4rem;
+   font-size:0.95rem
 }
 
 .case-gallery {
@@ -102,15 +103,20 @@
 /* =========================================================
    RESPONSIVE — TABLET & DESKTOP (≥768px)
    ========================================================= */
-@media screen and (min-width: 720px) {
+@media screen and (min-width: 768px) {
 .cta-box {
     border-radius: 0;
 }
+   .page-list li, .page-text {
+   font-size:1.05rem;
+   }
 }
 
 /* =========================================================
    RESPONSIVE — MOBILE (<768px)
    ========================================================= */
-@media screen and (min-width: 767px) {
-
+@media screen and (min-width: 720px) {
+.page-list li, .page-text {
+   font-size:1rem;
+   }
 }
