@@ -980,6 +980,7 @@ padding: 12px 24px;
     position: fixed;
     bottom: 30px;
     margin: 0 auto;
+    padding:12px
     right: 0;
     left: 0;
     z-index: 1000;
@@ -1025,7 +1026,7 @@ padding: 12px 24px;
     font-size: 1.3rem;
     color: var(--white);
     background: var(--green);
-    border-radius: var(--radius-md);
+    border-radius: 100px;
     box-shadow: 0 4px 15px rgba(74, 109, 88, 0.4);
 }
 
@@ -1160,7 +1161,7 @@ padding: 12px 24px;
     /* Bottom Nav */
     .bottom-nav {
         max-width: 718px;
-                    border-radius: var(--radius-lg);
+                    border-radius: 100px;
 
     }
 
@@ -1182,7 +1183,7 @@ padding: 12px 24px;
         max-width:768px;
                 display: block;
     }
-    .nav-item-main {border-radius: var(--radius-md);}
+    .nav-item-main {border-radius: 100px;}
     .title h2 {
         line-height:1.15;
     font-size: var(--title);
