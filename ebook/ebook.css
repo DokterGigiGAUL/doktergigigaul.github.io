@@ -220,7 +220,7 @@ margin: 0px -24px 0 0;
 /* =========================================================
    RESPONSIVE — TABLET & DESKTOP (≥768px)
    ========================================================= */
-@media screen and (min-width: 720px) {
+@media screen and (min-width: 720px) and (max-width:767px){
 .h-scroll {
 margin: 0px -24px 0 0;
    padding:0px;
