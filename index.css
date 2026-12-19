@@ -1187,7 +1187,7 @@ padding: 12px 24px;
 /* =========================================================
    RESPONSIVE — TABLET & DESKTOP (720px)
    ========================================================= */
-@media screen and (min-width: 720px) and (max-width:768px){
+@media screen and (min-width: 720px) and (max-width:767px){
     .hero-wrapper {
         flex-direction: row;
         border-radius: var(--radius-lg);
@@ -1260,7 +1260,7 @@ padding: 12px 24px;
 /* =========================================================
    RESPONSIVE — MOBILE (<768px)
    ========================================================= */
-@media screen and (max-width: 720px) {
+@media screen and (max-width:719px){
     .location-list {
         grid-template-columns: 1fr;
     }
