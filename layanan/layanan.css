@@ -70,9 +70,9 @@
 
 .layanan h2 {
     margin-bottom: 16px;
-    font-size: 1.3rem;
+    font-size: var(--subheader);
     font-weight: 800;
-    color: var(--primary);
+    color: var(--dark);
 }
 
 .location-button{
