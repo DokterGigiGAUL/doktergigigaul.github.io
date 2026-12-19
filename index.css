@@ -161,7 +161,7 @@ ul li {line-height: 1.4rem;}
 
 .hero-title {
     margin-bottom: 12px;
-    font-size: var(--header);
+    font-size: var(--subtitle);
     font-weight: 800;
     line-height: 1.1;
     letter-spacing: -0.5px;
