@@ -345,7 +345,7 @@ border-radius: var(--radius-lg);
 /* =========================================================
    RESPONSIVE — MOBILE (<768px)
    ========================================================= */
-@media screen and (min-width: 720px) {
+@media screen and (min-width: 720px) and (max-width:767px){
 .article-compact-list {
         margin-top: 0px;
     }
