@@ -72,7 +72,7 @@
     font-weight: 600;
     text-align: center;
     border: none;
-    border-radius: 12px;
+    border-radius: var(--radius-sm);
     cursor: pointer;
     transition: background 0.2s;
 }
@@ -212,6 +212,8 @@ margin: 0px -24px 0 0;
    
    .btn-beli {
     font-size: 0.95rem;
+          border-radius: var(--radius-md);
+
 }
 }
 
