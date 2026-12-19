@@ -405,7 +405,7 @@ ul li {line-height: 1.4rem;}
 
 .title h2 {
     margin-bottom: 6px;
-    font-size: var(--header);
+    font-size: var(--subtitle);
     font-weight: 800;
     line-height: 1.1;
     letter-spacing: -0.5px;
@@ -1187,7 +1187,7 @@ padding: 12px 24px;
     .nav-item-main {border-radius: 100px;}
     .title h2 {
         line-height:1.15;
-    font-size: var(--title);
+    font-size: var(--subtitle);
     }
     .floating-card-name, .desc, .hero-desc, .btn-hero {font-size: 1.05rem;}
     .btn-telemedicine, .btn-booking, .service-info p, .nav-item {font-size: 0.95rem;}
