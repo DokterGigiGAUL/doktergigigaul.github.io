@@ -72,7 +72,7 @@ ul li {line-height: 1.4rem;}
     padding: 0px 24px 6px;
     backdrop-filter: blur(12px);
     max-width: 1024px;
-    margin: 0 auto;
+    margin: 0 auto 12px;
 }
 
 .user-greeting {
@@ -1067,6 +1067,7 @@ padding: 12px 24px;
     .hero-wrapper {
         flex-direction: row;
             border-radius: var(--radius-lg);
+        margin-top:24px;
     }
 
     .hero-title {
@@ -1201,6 +1202,8 @@ padding: 12px 24px;
     .hero-wrapper {
         flex-direction: row;
         border-radius: var(--radius-lg);
+                margin-top:24px;
+
     }
     .hero-image-area {
         flex: 1;
