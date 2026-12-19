@@ -405,7 +405,7 @@ ul li {line-height: 1.4rem;}
 
 .title h2 {
     margin-bottom: 6px;
-    font-size: var(--subtitle);
+    font-size: var(--subheader);
     font-weight: 800;
     line-height: 1.1;
     letter-spacing: -0.5px;
