@@ -411,17 +411,6 @@ ul li {line-height: 1.4rem;}
     letter-spacing: -0.5px;
 }
 
-/* =========================================================
-   LAYANAN (VERTICAL LIST)
-   ========================================================= 
-.schedule-section {
-    background-color: var(--bg-body);
-    padding: 24px 24px;
-    margin: 0;
-    border-top: 1px solid rgba(0,0,0,0.03);
-    border-bottom: 1px solid rgba(0,0,0,0.03);
-}*/
-
 .service-list {
     display: flex;
     flex-direction: column;
@@ -1198,7 +1187,7 @@ padding: 12px 24px;
 /* =========================================================
    RESPONSIVE — TABLET & DESKTOP (720px)
    ========================================================= */
-@media screen and (min-width: 720px) {
+@media screen and (min-width: 720px) and (max-width:768px){
     .hero-wrapper {
         flex-direction: row;
         border-radius: var(--radius-lg);
@@ -1351,8 +1340,7 @@ padding: 12px 24px;
     --app-bg: #F5F5F7;
     --text-dark: #1A241D;
     --text-muted: #6B7C71;
-    */
-     /*
+    
     --bg-warm: #FCFAF5;
     --btn-sage-light: #D2E3C8;
     --btn-sage-text: #2C3E2D;
@@ -1360,4 +1348,16 @@ padding: 12px 24px;
     --bg-warm: #F5F5F7;
     --btn-sage-light: #AAAAAA;
     --btn-sage-text: #1d1d1f;
-    --pill-bg: #f0f0f0;*/
+    --pill-bg: #f0f0f0;
+
+
+ =========================================================
+   LAYANAN (VERTICAL LIST)
+   ========================================================= 
+.schedule-section {
+    background-color: var(--bg-body);
+    padding: 24px 24px;
+    margin: 0;
+    border-top: 1px solid rgba(0,0,0,0.03);
+    border-bottom: 1px solid rgba(0,0,0,0.03);
+}*/
