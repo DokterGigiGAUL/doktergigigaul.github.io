@@ -425,7 +425,7 @@ ul li {line-height: 1.4rem;}
 .service-list {
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 18px;
 }
 
 .service-card {
