@@ -577,7 +577,7 @@ ul li {line-height: 1.4rem;}
     top: 14px;
     left: 14px;
     z-index: 2;
-    background: rgba(255, 255, 255, 0.88)var(--accent);
+    background: var(--accent);
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
     color: var(--white);
