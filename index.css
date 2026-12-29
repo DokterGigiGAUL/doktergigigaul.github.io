@@ -1278,7 +1278,7 @@ padding: 12px 24px;
   border-radius: 50px; /* Membuat bentuk kapsul */
   
   /* Warna */
-  background-color: #357a82; /* Warna teal sesuai gambar */
+  background-color: var(--accent); /* Warna teal sesuai gambar */
   color: #ffffff;
   
   /* Tipografi */
@@ -1296,7 +1296,7 @@ padding: 12px 24px;
 
 /* Efek saat kursor diarahkan (hover) */
 .button:hover {
-  background-color: #2b666d;
+  background-color: #0066cc;
 }
 
 /* Efek saat ditekan (active) */
@@ -1312,7 +1312,7 @@ padding: 12px 24px;
   width: 28px;
   height: 28px;
   background-color: #ffffff;
-  color: #357a82; /* Warna panah sama dengan warna tombol */
+  color: var(--accent); /* Warna panah sama dengan warna tombol */
   border-radius: 50%;
   transition: transform 0.2s ease;
 }
