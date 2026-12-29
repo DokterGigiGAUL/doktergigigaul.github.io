@@ -188,7 +188,9 @@
 }
 
 .article-layout{
-   
+      gap: 24px; 
+   align-items: stretch; 
+   margin-bottom: 24px;
 }
 /* ---------- Compact List ---------- */
 .article-compact-list {
