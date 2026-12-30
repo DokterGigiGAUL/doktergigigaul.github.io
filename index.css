@@ -1212,7 +1212,7 @@ padding: 12px 24px;
     position: absolute;
     top: auto !important;
     bottom: 20px;
-    left: 20px;
+    left: -60px;
     right: 20px;
     z-index: 3;
     padding: 16px;
