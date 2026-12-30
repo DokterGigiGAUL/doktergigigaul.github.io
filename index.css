@@ -281,7 +281,7 @@ ul li {line-height: 1.4rem;}
 
 .floating-card-pre {
     margin-bottom: 8px;
-    font-size: 0.65rem;
+    font-size: 0.5rem;
     font-weight: 700;
     letter-spacing: 2px;
     text-transform: uppercase;
@@ -304,7 +304,7 @@ ul li {line-height: 1.4rem;}
 }
 
 .floating-card-desc {
-    font-size: 0.65rem;
+    font-size: 0.75rem;
     color: var(--primary);
 }
 
@@ -1109,6 +1109,10 @@ padding: 12px 24px;
     }
 
     .floating-card-pre {
+    font-size: 0.65rem;
+    }
+
+        .floating-card-desc {
     font-size: 0.75rem;
     }
     /* Layanan */
